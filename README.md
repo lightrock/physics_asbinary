@@ -10,7 +10,9 @@ The historical pre-2019 characteristic impedance of vacuum (Z₀) inspired the r
 
 ## Research paper
 
-**[Information Before Interpretation — full research paper (HTML)](docs/Information_Process_Mathematics_Physics_Constants_Research_Paper.html)**
+**[Information Before Interpretation — read the full research paper](https://lightrock.github.io/physics_asbinary/Information_Process_Mathematics_Physics_Constants_Research_Paper.html)**
+
+[HTML source in the repository](docs/Information_Process_Mathematics_Physics_Constants_Research_Paper.html)
 
 [Download the standalone HTML paper](https://raw.githubusercontent.com/lightrock/physics_asbinary/main/docs/Information_Process_Mathematics_Physics_Constants_Research_Paper.html) and open it in a browser for the formatted, offline-readable version.
 
