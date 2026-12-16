@@ -26,6 +26,14 @@ The paper presents the methodology, constant-by-constant findings available in t
 
 This second paper investigates the historical 39-bit Z₀ as an evolving information machine: three-bit operation addresses, packet framing, observers and boundary noncommutativity, the 3 × 13 rail decomposition, a native tetrahedral subgroup of SU(3), and the invisible common mode. Includes all four historical BigCalc2 layouts and an executable, offline exact-verification appendix. The physical interpretations are exploratory.
 
+## Research paper III: Spatial Mechanics
+
+**[Spatial Mechanics — Emergent Geometry from Continuous Pointer Swapping and Processing Delay](https://lightrock.github.io/physics_asbinary/Spatial_Mechanics_Pointer_Swapping_Research_Paper.html)**
+
+[HTML source](docs/Spatial_Mechanics_Pointer_Swapping_Research_Paper.html) · [Download standalone HTML](https://raw.githubusercontent.com/lightrock/physics_asbinary/main/docs/Spatial_Mechanics_Pointer_Swapping_Research_Paper.html)
+
+The third paper investigates Francom's hypothesis that processing delay produces apparent space and pointer relationships swap continuously. An explicitly defined alternating four-pointer algebra yields a diamond network, an exact cubic delay-ball growth theorem, and isotropic diffusion. Includes mathematical proofs, reproduced numerical experiments, and an executable verification appendix. The necessary algebraic assumptions and unresolved difference between the tick metric and physical Euclidean distance are stated explicitly.
+
 ## Initial experimental results
 
 | Measure | Reported result |
