@@ -50,6 +50,14 @@ The fourth paper develops Francom's hypothesis that clumped information processe
 
 The fifth paper tests whether finite processing budgets produce statistical clumping without an explicit attractive force or an imposed maximum occupancy. It proves the exact stationary distribution for independently provisioned machines, compares a shared computational bottleneck, measures membership turnover in tagged pairs, and establishes that scalar slowdown alone has zero conditional directional drift. Includes 51 reproduced simulation runs, mathematical proofs, three data figures, raw results, C and Python sources, and an offline equilibrium verifier. Planet formation is the motivating research direction, not a demonstrated physical process.
 
+## Research paper VI: Spatial Mechanics IV
+
+**[Spatial Mechanics IV — The Relational Rotor](https://lightrock.github.io/physics_asbinary/Spatial_Mechanics_IV_Relational_Rotor_Research_Paper.html)**
+
+[HTML source](docs/Spatial_Mechanics_IV_Relational_Rotor_Research_Paper.html) · [Download standalone HTML](https://raw.githubusercontent.com/lightrock/physics_asbinary/main/docs/Spatial_Mechanics_IV_Relational_Rotor_Research_Paper.html) · [Experimental record](docs/Z0_Machine_Triangular_Relational_Rotor_Experiment.md)
+
+The sixth paper returns to coupled 39-bit Z₀ machines and investigates identifiable localized structures. It derives the shared-port confined-subspace dimension, constructs a 15-tick triangular phase rotor with opposite labeled orientations, and establishes the exact synchronization-protection criterion: repeated observer contacts spaced by multiples of 39 or 105 ticks leave the original core trajectory unchanged in the supplied model. Includes six exact support tests, six repeated-contact experiments for both orientations, three embedded scientific figures, full reproducible JavaScript and an offline mathematical verifier. The rotor is a classical information pattern, not an identified electron or a demonstration of quantum measurement.
+
 ## Initial experimental results
 
 | Measure | Reported result |
