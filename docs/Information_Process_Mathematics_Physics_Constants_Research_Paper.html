@@ -34,6 +34,12 @@ h1{font-family:Georgia,serif;font-weight:normal;font-size:clamp(2.4rem,5vw,4.2re
 .z0-chart-image{display:flex;align-items:center;justify-content:center;flex:1;width:100%}
 .z0-chart-image img{display:block;width:min(100%,300px);height:auto;max-width:100%;object-fit:contain}
 @media(max-width:700px){.z0-compare{grid-template-columns:1fr}.z0-compare .z0-exact{font-size:clamp(16px,4.3vw,28px)}}
+
+.z0-aligned{width:100%;max-width:21ch;margin:24px auto;font-family:"Courier New",Courier,monospace;font-size:clamp(14px,2.2vw,28px);font-weight:600;line-height:1.45;color:#192830;font-variant-ligatures:none;letter-spacing:0;white-space:pre}
+.z0-row{display:grid;grid-template-columns:3ch minmax(0,1fr) 3ch;align-items:center;min-height:1.45em}
+.z0-cell-0{text-align:left}.z0-cell-1{text-align:center}.z0-cell-2{text-align:right}
+.z0-transcription{margin:12px 0;color:var(--muted);font-size:.9rem}.z0-transcription pre{white-space:pre;overflow:auto;font-family:"Courier New",Courier,monospace}
+@media(max-width:700px){.z0-aligned{font-size:clamp(14px,4vw,28px)}}
 </style></head><body><main>
 <header><div class="kicker">Information Process Mathematics · Research paper · Working edition 0.1</div>
 <h1>Information Before Interpretation</h1>
@@ -57,16 +63,8 @@ edge   down      up       strange       gap    down     edge</div><p>Four nonove
 <div class="z0-compare">
 <div class="z0-plate">
 <h4>Forward Z₀ — original self-expression layout</h4>
-<pre class="z0-exact" aria-label="Original forward Z0 layout, preserving every space and line break">        1 0
-
-101      11      101
-101              101
-110    0 0 0 0    011
-         0 0 0
-101      11      101
-
-         0 1</pre>
-<div class="z0-check">39 original bits · original order · whitespace only</div>
+<div class="z0-aligned" role="img" aria-label="Forward Z0 diagram with fixed left and right triplet columns and centered interior groups"><div class="z0-row"><span class="z0-cell-0">&#160;</span><span class="z0-cell-1">1 0</span><span class="z0-cell-2">&#160;</span></div><div class="z0-row"><span class="z0-cell-0">&#160;</span><span class="z0-cell-1">&#160;</span><span class="z0-cell-2">&#160;</span></div><div class="z0-row"><span class="z0-cell-0">101</span><span class="z0-cell-1">11</span><span class="z0-cell-2">101</span></div><div class="z0-row"><span class="z0-cell-0">101</span><span class="z0-cell-1">&#160;</span><span class="z0-cell-2">101</span></div><div class="z0-row"><span class="z0-cell-0">110</span><span class="z0-cell-1">0 0 0 0</span><span class="z0-cell-2">011</span></div><div class="z0-row"><span class="z0-cell-0">&#160;</span><span class="z0-cell-1">0 0 0</span><span class="z0-cell-2">&#160;</span></div><div class="z0-row"><span class="z0-cell-0">101</span><span class="z0-cell-1">11</span><span class="z0-cell-2">101</span></div><div class="z0-row"><span class="z0-cell-0">&#160;</span><span class="z0-cell-1">&#160;</span><span class="z0-cell-2">&#160;</span></div><div class="z0-row"><span class="z0-cell-0">&#160;</span><span class="z0-cell-1">0 1</span><span class="z0-cell-2">&#160;</span></div></div>
+<div class="z0-check">39 original bits · original order · aligned geometric reconstruction</div>
 </div>
 <div class="z0-chart">
 <h4>Standard Model gauge-boson chart</h4>
@@ -74,8 +72,17 @@ edge   down      up       strange       gap    down     edge</div><p>Four nonove
 <div class="z0-check">Reference diagram supplied by the author, rotated upright</div>
 </div>
 </div>
-<figcaption><strong>Visual comparison: the architecture of the information.</strong> The left panel preserves the exact spacing of the <a href="https://lightrock.github.io/Z0_AsBinary/z0-binary-structure.html">original forward Z₀ diagram</a>. The right panel shows the gauge-boson chart that motivated the author's comparison. Notice the outer groups, the separated central region and the apparent channels between them. The motivating discovery question is whether the natural geometry and reading paths of the 39-bit object reveal the locations and operational roles of its constituents, rather than merely resembling a familiar diagram. Removing whitespace from the left panel reproduces the original 39 bits.</figcaption>
+<figcaption><strong>Visual comparison: the architecture of the information.</strong> The left panel reconstructs the geometry of the <a href="https://lightrock.github.io/Z0_AsBinary/z0-binary-structure.html">original forward Z₀ diagram</a> on a common axis, preserving all original bit groups and row breaks. The archived text transcription had one-character offsets in the right-hand strange-quark triplet and central groups; the display corrects these spacing artifacts only. The right panel shows the gauge-boson chart that motivated the author's comparison. Notice the outer groups, the separated central region and the apparent channels between them. The motivating discovery question is whether the natural geometry and reading paths of the 39-bit object reveal the locations and operational roles of its constituents, rather than merely resembling a familiar diagram. Removing whitespace from the left panel reproduces the original 39 bits.</figcaption>
 </figure>
+<details class="z0-transcription"><summary>Archived source transcription (verbatim spacing)</summary><pre class="z0-exact" aria-label="Original forward Z0 layout, preserving every space and line break">        1 0
+
+101      11      101
+101              101
+110    0 0 0 0    011
+         0 0 0
+101      11      101
+
+         0 1</pre></details>
 <div class="z0-codebook">
 <h4>Eight possible three-bit interaction labels</h4>
 <div class="z0-codes"><code>000</code><code>001</code><code>010</code><code>011</code><code>100</code><code>101</code><code>110</code><code>111</code></div>
