@@ -16,7 +16,7 @@ h1{font-family:Georgia,serif;font-weight:normal;font-size:clamp(2.4rem,5vw,4.2re
 .note{border-left:3px solid #7b969e;padding:9px 16px;background:#f6f8f8;margin:18px 0}.tag{font-weight:700;font-size:.78em;letter-spacing:.025em;color:var(--accent)}code{font-family:ui-monospace,Consolas,monospace;overflow-wrap:anywhere}.bar{height:12px;background:#dce7e9;display:block;max-width:340px}.bar i{display:block;background:#237180;height:100%}.graph{padding:12px 0}.gline{display:grid;grid-template-columns:minmax(115px,200px) 1fr 100px;gap:10px;align-items:center;margin:8px 0;font-size:.9rem}.gline .bar{max-width:none}.refs{font-size:.9rem}.foot{margin-top:45px;border-top:2px solid var(--accent);padding-top:20px;font-size:.85rem;color:var(--muted)}
 @media(max-width:600px){nav{columns:1}.stats{grid-template-columns:1fr}.gline{grid-template-columns:110px 1fr 72px;gap:5px}td,th{padding:7px}}
 @media print{body{background:white;font-size:10.5pt}main{padding:0;max-width:none}h2,h3{break-after:avoid}nav{display:none}.stats,.eq,.note{break-inside:avoid}a{color:inherit}table{font-size:9pt}}
-</style></head><body><main>
+.fig{margin:18px 0 22px;padding:0}.fig svg{width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:#fff}.fig figcaption{margin-top:8px;color:var(--muted);font-size:.94rem}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style></head><body><main>
 <header><div class="kicker">Information Process Mathematics · Research paper · Working edition 0.1</div>
 <h1>Information Before Interpretation</h1>
 <div class="subtitle">Recovering the mathematical ancestry of physical constants from anonymous integers and binary information</div>
@@ -32,7 +32,128 @@ B = 579769² − 201490² = 295533873261
 A² + B² = Z²
 (579769 + 201490i)(579769 − 201490i) = Z
 246786494638² ≡ −1 (mod Z)</div><p>These are exact integer facts, verified again in the preparation of this report. Every prime congruent to 1 modulo 4 is a sum of two squares; the mathematical interest is in this particular integer’s relatives and their information structure, not in claiming that the theorem itself is new.</p><h3>4.1. Literal segmentation and its controls</h3><div class="eq">10 | 10111101 | 101101 | 1100000011 | 000 | 10111101 | 01
-edge   down      up       strange       gap    down     edge</div><p>Four nonoverlapping closure words account for 32 of the 39 bits (82.05%). The original three closure patterns were historically identified with knowledge of Z₀, so their descriptive rarity is not an unbiased discovery probability.</p><div class="tablewrap"><table><thead><tr><th>Test</th><th>Reported outcome</th></tr></thead><tbody><tr><td>100,000 width/population/end-bit/mod-4 matched random seeds</td><td>None reached 32 covered bits; best 30.</td></tr><tr><td>Exact matched-population combinatorics</td><td>7,307,872,110 candidates; 15,405 contain the four specified words; 908 of those prime.</td></tr><tr><td>10,000 sampled matched primes</td><td>None reached 32; best 26.</td></tr><tr><td>Precision cuts of 7–12 significant digits</td><td>Coverage 0, 6, 0, 8, 6, 32 bits respectively.</td></tr><tr><td>All six historical quark signatures in an orbit state</td><td>Reported at generation 2,659; 65 of 100 comparable control orbits also had a match.</td></tr></tbody></table></div><p>The last test allows orientation changes and overlap. The transcript's reported charm word in that test is inconsistent with the earlier repository's raw charm signature (128, or 10000000 in binary); the all-six interpretation therefore needs a source-word audit. The generation state itself is reproducible. The four-word segmentation, by contrast, can be directly inspected without reordering the 39 bits.</p><h3>4.2. The up-quark closure word as an algebraic factor</h3><p>Interpret the bit string as a polynomial over GF(2), so addition is XOR and multiplication is carryless. Although the integer is prime in ordinary arithmetic, its binary polynomial is reducible.</p><div class="eq">Z(x) = (x + 1)³ (x² + x + 1) Q₃₃(x)
+edge   down      up       strange       gap    down     edge</div><p>Four nonoverlapping closure words account for 32 of the 39 bits (82.05%). The original three closure patterns were historically identified with knowledge of Z₀, so their descriptive rarity is not an unbiased discovery probability.</p><div class="tablewrap"><table><thead><tr><th>Test</th><th>Reported outcome</th></tr></thead><tbody><tr><td>100,000 width/population/end-bit/mod-4 matched random seeds</td><td>None reached 32 covered bits; best 30.</td></tr><tr><td>Exact matched-population combinatorics</td><td>7,307,872,110 candidates; 15,405 contain the four specified words; 908 of those prime.</td></tr><tr><td>10,000 sampled matched primes</td><td>None reached 32; best 26.</td></tr><tr><td>Precision cuts of 7–12 significant digits</td><td>Coverage 0, 6, 0, 8, 6, 32 bits respectively.</td></tr><tr><td>All six historical quark signatures in an orbit state</td><td>Reported at generation 2,659; 65 of 100 comparable control orbits also had a match.</td></tr></tbody></table></div><p>The last test allows orientation changes and overlap. The transcript's reported charm word in that test is inconsistent with the earlier repository's raw charm signature (128, or 10000000 in binary); the all-six interpretation therefore needs a source-word audit. The generation state itself is reproducible. The four-word segmentation, by contrast, can be directly inspected without reordering the 39 bits.</p>
+<h3>4.1.1. Proto-geometry, natural line breaks and the machine hypothesis</h3>
+<p>The historical discovery claim is stronger than an ordinary substring match. The quark-like reading was not obtained by scrambling the information until something fit; it arose by preserving the original 39 bits and reading them through their own apparent visual grammar. In that sense the line breaks, word breaks and outside-reading paths are part of the evidence to preserve, even though they remain interpretive rather than proven.</p>
+<figure class="fig">
+<svg viewBox="0 0 980 520" role="img" aria-label="Proto-geometry diagram of Z0 showing natural line breaks, word boundaries, and a gluon hypothesis">
+  <rect x="1" y="1" width="978" height="518" rx="14" fill="#fbfcfa" stroke="#d5dfe1"/>
+  <text x="24" y="34" font-size="21" fill="#183e48" font-family="Georgia,serif">Forward Z₀ as a structured information object</text>
+  <text x="24" y="58" font-size="13" fill="#52646d">Interpretive preservation diagram: exact bits, natural line breaks, quark-word closures and a candidate gluon-centered machine reading.</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#192830" font-size="22">
+    <text x="140" y="126">10</text>
+    <text x="92" y="178">10111101</text>
+    <text x="108" y="230">101101</text>
+    <text x="74" y="282">1100000011</text>
+    <text x="134" y="334">000</text>
+    <text x="92" y="386">10111101</text>
+    <text x="140" y="438">01</text>
+  </g>
+
+  <g font-size="13" fill="#52646d">
+    <text x="220" y="126">edge</text>
+    <text x="220" y="178">DOWN closure word</text>
+    <text x="220" y="230">UP closure word</text>
+    <text x="220" y="282">STRANGE closure word</text>
+    <text x="220" y="334">central 3-bit gap</text>
+    <text x="220" y="386">DOWN closure word</text>
+    <text x="220" y="438">edge</text>
+  </g>
+
+  <path d="M56 92 L52 450" fill="none" stroke="#d5dfe1" stroke-width="1.5"/>
+  <path d="M56 92 L220 92" fill="none" stroke="#d5dfe1" stroke-width="1.5"/>
+  <text x="64" y="84" font-size="13" fill="#52646d">preserved forward line-break layout</text>
+
+  <g transform="translate(505,255)">
+    <circle cx="0" cy="0" r="38" fill="#f0f8f4" stroke="#1c6b4f" stroke-width="2.2"/>
+    <text x="-18" y="7" font-size="22" fill="#183e48" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">000</text>
+    <text x="-86" y="-82" font-size="13" fill="#52646d">candidate machine center / gluon index scaffold</text>
+    <g><circle cx="0" cy="-118" r="26" fill="#fff" stroke="#183e48" stroke-width="1.6"/><text x="-18" y="-112" font-size="16" fill="#183e48" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">001</text></g><g><circle cx="84" cy="-84" r="26" fill="#fff" stroke="#183e48" stroke-width="1.6"/><text x="66" y="-78" font-size="16" fill="#183e48" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">010</text></g><g><circle cx="118" cy="0" r="26" fill="#fff" stroke="#183e48" stroke-width="1.6"/><text x="100" y="6" font-size="16" fill="#183e48" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">011</text></g><g><circle cx="84" cy="84" r="26" fill="#fff" stroke="#183e48" stroke-width="1.6"/><text x="66" y="90" font-size="16" fill="#183e48" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">100</text></g><g><circle cx="0" cy="118" r="26" fill="#fff" stroke="#183e48" stroke-width="1.6"/><text x="-18" y="124" font-size="16" fill="#183e48" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">101</text></g><g><circle cx="-84" cy="84" r="26" fill="#fff" stroke="#183e48" stroke-width="1.6"/><text x="-102" y="90" font-size="16" fill="#183e48" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">110</text></g><g><circle cx="-118" cy="0" r="26" fill="#fff" stroke="#183e48" stroke-width="1.6"/><text x="-136" y="6" font-size="16" fill="#183e48" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">111</text></g><g><circle cx="-84" cy="-84" r="26" fill="#fff" stroke="#183e48" stroke-width="1.6"/><text x="-102" y="-78" font-size="16" fill="#183e48" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">000</text></g>
+    <path d="M0 -76 C 55 -74, 93 -47, 112 -4" fill="none" stroke="#c8d5d7" stroke-width="1.4" marker-end="url(#arrow)"/>
+    <path d="M112 4 C 100 52, 59 88, 7 111" fill="none" stroke="#c8d5d7" stroke-width="1.4" marker-end="url(#arrow)"/>
+    <path d="M-9 111 C -58 96, -97 57, -111 8" fill="none" stroke="#c8d5d7" stroke-width="1.4" marker-end="url(#arrow)"/>
+    <path d="M-110 -8 C -98 -57, -58 -96, -8 -110" fill="none" stroke="#c8d5d7" stroke-width="1.4" marker-end="url(#arrow)"/>
+  </g>
+
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 z" fill="#c8d5d7"/>
+    </marker>
+  </defs>
+
+  <text x="653" y="150" font-size="14" fill="#52646d">Eight 3-bit states are shown as an interpretive</text>
+  <text x="653" y="170" font-size="14" fill="#52646d">gluon-location sketch. This is a hypothesis about</text>
+  <text x="653" y="190" font-size="14" fill="#52646d">where operational channels might live if Z₀ is read</text>
+  <text x="653" y="210" font-size="14" fill="#52646d">as a machine rather than only as a static number.</text>
+  <text x="653" y="250" font-size="14" fill="#52646d">Natural-reading ideas to test:</text>
+  <text x="673" y="276" font-size="13" fill="#52646d">• row order</text>
+  <text x="673" y="298" font-size="13" fill="#52646d">• outside clockwise / counter-clockwise</text>
+  <text x="673" y="320" font-size="13" fill="#52646d">• forward / reverse / inverse / inverse-reverse</text>
+  <text x="673" y="342" font-size="13" fill="#52646d">• word boundaries and edge bits</text>
+  <text x="673" y="364" font-size="13" fill="#52646d">• center-versus-boundary roles in evolution</text>
+</svg>
+<figcaption>The left panel preserves the historically emphasized line breaks and closure words without changing bit order. The right panel is an explicit statement of the stronger interpretive hypothesis: if the 39-bit object is a machine, the line breaks and central <span class="mono">000</span> suggest where candidate gluon-like operational channels may live. This figure preserves the idea; it does not prove the mapping.</figcaption>
+</figure>
+<p>That stronger hypothesis suggests a distinction between static content and operational role. The quark words would then be structured stored information, while the 3-bit gluon states would be candidate interaction labels, transition channels or routing sites. The key scientific requirement is not aesthetic resemblance but executable consequence: a useful hypothesis must imply concrete reading orders, transformations or invariants that can be tested against controls.</p>
+
+<figure class="fig">
+<svg viewBox="0 0 520 520" role="img" aria-label="Spiral information map of the 39 forward Z0 bits">
+  <rect x="1" y="1" width="518" height="518" rx="12" fill="#fbfcfa" stroke="#d5dfe1"/>
+  <text x="24" y="34" font-size="18" fill="#183e48" font-family="Georgia,serif">Illustrative information spiral</text>
+  <text x="24" y="54" font-size="12" fill="#52646d">Forward-order 39-bit Z₀ seed; filled dots are 1, open dots are 0.</text>
+  <path d="M 260 250 L 274.0 250.0 L 276.0 252.8 L 277.4 256.4 L 278.0 260.4 L 277.7 264.9 L 276.3 269.5 L 273.8 274.0 L 270.2 278.2 L 265.5 281.8 L 259.9 284.5 L 253.4 286.2 L 246.4 286.7 L 239.1 285.7 L 231.7 283.3 L 224.6 279.3 L 218.1 273.8 L 212.4 266.9 L 208.0 258.7 L 205.0 249.5 L 203.6 239.5 L 204.2 229.1 L 206.7 218.5 L 211.3 208.3 L 217.8 198.6 L 226.3 190.1 L 236.5 183.0 L 248.2 177.7 L 261.0 174.4 L 274.5 173.5 L 288.4 175.1 L 302.2 179.2 L 315.4 185.9 L 327.4 195.1 L 338.0 206.6 L 346.5 220.1 L 352.6 235.2 L 356.1 251.6 L 356.6 268.8 L 353.9 286.1 L 348.2 303.1 L 339.3 319.1 L 327.5 333.6 L 313.0 346.1 L 296.2 356.0 L 277.5 363.0 L 257.5 366.6 L 236.8 366.6 L 216.1 362.9 L 195.9 355.5 L 177.0 344.4 L 160.1 330.0 L 145.7 312.4 L 134.4 292.3 L 126.7 270.1 L 122.9 246.5 L 123.4 222.3 L 128.2 198.1 L 137.3 174.7 L 150.6 153.0 L 167.7 133.6 L 188.3 117.3 L 211.8 104.7 L 237.5 96.3 L 264.6 92.4 L 292.5 93.4 L 320.1 99.3 L 346.6 110.2 L 371.1 125.7 L 392.9 145.5 L 411.1 169.2 L 425.0 196.0 L 434.1 225.2 L 438.1 256.0 L 436.5 287.4 L 429.4 318.4 L 416.9 348.1 L 399.1 375.4 L 376.5 399.5 L 349.8 419.5 L 319.6 434.7 L 286.9 444.6 L 252.5 448.5 L 217.6 446.4 L 183.1 438.1 L 150.3 423.8 L 120.2 403.8 L 93.8 378.5 L 71.9 348.6 L 55.5 315.1 L 45.0 278.8 L 41.0 240.8 L 43.7 202.3 L 53.2 164.5 L 69.3 128.6 L 91.7 95.7 L 119.8 66.9 L 152.7 43.3 L 189.7 25.6 L 229.5 14.5 L 271.1 10.5 L 313.1 13.9 L 354.3 24.6 L 393.3 42.6 L 428.9 67.3 L 460.0 98.1 L 485.4 134.2 L 504.3 174.5 L 516.0 218.0 L 519.9 263.1 L 515.9 308.7 L 503.9 353.2 L 484.1 395.3 L 457.0 433.7 L 423.4 467.0 L 384.1 494.2 L 340.4 514.2 L 293.4 526.5 L 244.7 530.3 L 195.6 525.6 L 147.7 512.3 L 102.5 490.6 L 61.4 461.2 L 25.9 424.7 L -3.0 382.3 L -24.2 335.2 L -37.0 284.7 L -40.8 232.3 L -35.3 179.7 L -20.6 128.4 L 2.9 80.2 L 34.8 36.4 L 74.0 -1.4 L 119.6 -31.9 L 170.2 -54.3 L 224.3 -67.5 L 280.3 -71.2 L 336.4 -64.9 L 391.0 -48.9 L 442.3 -23.4 L 488.7 10.8 L 528.7 53.0 L 560.9 101.7 L 584.3 155.8 L 598.1 213.4 L 601.5 273.0 L 594.5 332.7 L 577.1 390.6 L 549.7 444.9 L 513.0 494.0 L 468.0 536.1 L 416.0 570.0 L 358.5 594.5 L 297.3 608.6 L 234.1 611.9 L 170.9 604.1 L 109.7 585.2 L 52.3 555.8 L 0.7 516.7 L -43.6 468.8 L -79.1 413.5" fill="none" stroke="#e4ecec" stroke-width="1.2"/>
+  <circle cx="274.0" cy="250.0" r="6.4" fill="#1c6b4f" stroke="#1c6b4f" stroke-width="1.5" />
+  <text x="226.0" y="240.0" font-size="12" fill="#183e48">bit 1</text>
+  <circle cx="274.4" cy="262.7" r="4.8" fill="#fff" stroke="#1c6b4f" stroke-width="1.5" />
+  <circle cx="263.2" cy="274.2" r="4.8" fill="#1c6b4f" stroke="#1c6b4f" stroke-width="1.5" />
+  <circle cx="243.6" cy="274.6" r="4.8" fill="#fff" stroke="#1c6b4f" stroke-width="1.5" />
+  <circle cx="226.4" cy="259.0" r="4.8" fill="#1c6b4f" stroke="#1c6b4f" stroke-width="1.5" />
+  <circle cx="224.1" cy="232.3" r="4.8" fill="#1c6b4f" stroke="#1c6b4f" stroke-width="1.5" />
+  <circle cx="242.7" cy="208.2" r="4.8" fill="#1c6b4f" stroke="#1c6b4f" stroke-width="1.5" />
+  <circle cx="276.2" cy="202.3" r="4.8" fill="#1c6b4f" stroke="#1c6b4f" stroke-width="1.5" />
+  <circle cx="308.2" cy="222.2" r="4.8" fill="#fff" stroke="#1c6b4f" stroke-width="1.5" />
+  <circle cx="319.6" cy="261.9" r="4.8" fill="#1c6b4f" stroke="#1c6b4f" stroke-width="1.5" />
+  <circle cx="300.2" cy="302.4" r="4.8" fill="#1c6b4f" stroke="#1c6b4f" stroke-width="1.5" />
+  <circle cx="255.3" cy="321.0" r="4.8" fill="#fff" stroke="#1c6b4f" stroke-width="1.5" />
+  <circle cx="205.9" cy="304.0" r="4.8" fill="#1c6b4f" stroke="#1c6b4f" stroke-width="1.5" />
+  <circle cx="178.6" cy="255.3" r="4.8" fill="#1c6b4f" stroke="#1c6b4f" stroke-width="1.5" />
+  <circle cx="191.2" cy="197.1" r="4.8" fill="#fff" stroke="#1c6b4f" stroke-width="1.5" />
+  <circle cx="242.1" cy="159.8" r="4.8" fill="#1c6b4f" stroke="#1c6b4f" stroke-width="1.5" />
+  <circle cx="308.7" cy="165.9" r="4.8" fill="#1c6b4f" stroke="#1c6b4f" stroke-width="1.5" />
+  <circle cx="357.0" cy="217.2" r="4.8" fill="#1c6b4f" stroke="#1c6b4f" stroke-width="1.5" />
+  <circle cx="359.4" cy="291.3" r="4.8" fill="#fff" stroke="#1c6b4f" stroke-width="1.5" />
+  <circle cx="309.8" cy="351.2" r="4.8" fill="#fff" stroke="#1c6b4f" stroke-width="1.5" />
+  <circle cx="229.3" cy="363.9" r="4.8" fill="#fff" stroke="#1c6b4f" stroke-width="1.5" />
+  <circle cx="157.5" cy="318.3" r="4.8" fill="#fff" stroke="#1c6b4f" stroke-width="1.5" />
+  <circle cx="132.7" cy="233.1" r="4.8" fill="#fff" stroke="#1c6b4f" stroke-width="1.5" />
+  <circle cx="172.0" cy="149.4" r="4.8" fill="#fff" stroke="#1c6b4f" stroke-width="1.5" />
+  <circle cx="260.2" cy="111.2" r="4.8" fill="#1c6b4f" stroke="#1c6b4f" stroke-width="1.5" />
+  <circle cx="355.1" cy="141.9" r="4.8" fill="#1c6b4f" stroke="#1c6b4f" stroke-width="1.5" />
+  <circle cx="407.9" cy="230.7" r="4.8" fill="#fff" stroke="#1c6b4f" stroke-width="1.5" />
+  <circle cx="388.3" cy="336.0" r="4.8" fill="#fff" stroke="#1c6b4f" stroke-width="1.5" />
+  <circle cx="301.1" cy="404.2" r="4.8" fill="#fff" stroke="#1c6b4f" stroke-width="1.5" />
+  <circle cx="186.9" cy="397.7" r="4.8" fill="#1c6b4f" stroke="#1c6b4f" stroke-width="1.5" />
+  <circle cx="102.8" cy="314.8" r="4.8" fill="#fff" stroke="#1c6b4f" stroke-width="1.5" />
+  <circle cx="94.2" cy="193.4" r="4.8" fill="#1c6b4f" stroke="#1c6b4f" stroke-width="1.5" />
+  <circle cx="170.1" cy="93.6" r="4.8" fill="#1c6b4f" stroke="#1c6b4f" stroke-width="1.5" />
+  <circle cx="296.5" cy="68.0" r="4.8" fill="#1c6b4f" stroke="#1c6b4f" stroke-width="1.5" />
+  <circle cx="411.6" cy="134.1" r="4.8" fill="#1c6b4f" stroke="#1c6b4f" stroke-width="1.5" />
+  <circle cx="455.6" cy="263.2" r="4.8" fill="#fff" stroke="#1c6b4f" stroke-width="1.5" />
+  <circle cx="402.0" cy="392.5" r="4.8" fill="#1c6b4f" stroke="#1c6b4f" stroke-width="1.5" />
+  <circle cx="273.1" cy="456.0" r="4.8" fill="#fff" stroke="#1c6b4f" stroke-width="1.5" />
+  <circle cx="130.9" cy="417.6" r="6.4" fill="#1c6b4f" stroke="#1c6b4f" stroke-width="1.5" />
+  <text x="142.9" y="421.6" font-size="12" fill="#183e48">bit 39</text>
+  <g transform="translate(22,458)">
+    <circle cx="10" cy="-4" r="5" fill="#1c6b4f" stroke="#1c6b4f" stroke-width="1.3"/>
+    <text x="24" y="0" font-size="12" fill="#52646d">1-bit</text>
+    <circle cx="86" cy="-4" r="5" fill="#fff" stroke="#1c6b4f" stroke-width="1.3"/>
+    <text x="100" y="0" font-size="12" fill="#52646d">0-bit</text>
+  </g>
+</svg>
+<figcaption>This polar scatter is a visual aid rather than a proof. It emphasizes that the forward bit order itself can be treated as a geometric object and inspected for natural neighborhoods, turns, branch-like groupings and candidate reading paths.</figcaption>
+</figure>
+<p>The spiral visualization is included because order itself may matter. A linear coefficient can also be viewed as a walk through space: turns, symmetries, branch-like excursions and recurrent angular neighborhoods may reveal organizational clues that are hard to see in one long row of bits. As with the proto-geometry figure above, this spiral is an exploratory visualization rather than a physical claim.</p><h3>4.2. The up-quark closure word as an algebraic factor</h3><p>Interpret the bit string as a polynomial over GF(2), so addition is XOR and multiplication is carryless. Although the integer is prime in ordinary arithmetic, its binary polynomial is reducible.</p><div class="eq">Z(x) = (x + 1)³ (x² + x + 1) Q₃₃(x)
 (x + 1)³ (x² + x + 1) = x⁵ + x³ + x² + 1
 Coefficient word = 101101</div><p>This factor is exactly the historical up-quark closure word. The factorization was independently rechecked using SymPy in this session. It is an exact relationship in a different algebra from the original substring observation. The same complete polynomial factor was reported in six other distinct corpus integers: alpha-particle mass-energy equivalent (5971920097), proton mass (1672621898), nuclear magneton in inverse meters per tesla (2542623432), shielded helion-to-proton magnetic-moment ratio (7617665603), kelvin–joule relationship (138064852), and inverse meter–kilogram relationship (2210219057). In 10,000 structurally matched random integers, 624 shared the factor. Its presence alone is therefore not rare enough to support a physical interpretation.</p><h3>4.3. Three finite-field machines underneath a single XOR orbit</h3><div class="eq">Sₜ₊₁ = Sₜ XOR RotL₃₉(Sₜ, 1)
 Pₜ(x) = (1 + x)ᵗ P₀(x) mod (x³⁹ − 1), over GF(2)
