@@ -1,5 +1,47 @@
-# Your project
+# Physics as Binary
 
-Replace this README with your project's own description and instructions.
+## Information before interpretation
 
-This template includes [Doctor Bones](drbones/README.md), a repository-native AI governance and project-memory layer. On the upstream repository, use **Use this template → Create a new repository** to get this layout. No installer is necessary.
+What happens when we give mathematics the published significant digits of physical constants, represented as integers and bits, without telling it what they mean?
+
+Physics publishes an extraordinarily valuable collection of information. This project investigates that information before attaching physical interpretations to its mathematical structure. Decimal placement, signs, units and other metadata are retained separately for physical interpretation and reconstruction; they are not inputs to the initial anonymous-integer experiment.
+
+The historical pre-2019 characteristic impedance of vacuum (Z₀) inspired the research, but no constant or mathematical technique is privileged. The investigation extends from binary genetics and finite fields to number theory, algebra, special functions, generative processes and mathematical closure compression.
+
+## Research paper
+
+**[Information Before Interpretation — full research paper (HTML)](docs/Information_Process_Mathematics_Physics_Constants_Research_Paper.html)**
+
+[Download the standalone HTML paper](https://raw.githubusercontent.com/lightrock/physics_asbinary/main/docs/Information_Process_Mathematics_Physics_Constants_Research_Paper.html) and open it in a browser for the formatted, offline-readable version.
+
+The paper presents the methodology, constant-by-constant findings available in the experimental record, exact mathematical identities, candidate reconstruction recipes, negative results, randomized controls and a research agenda for Numerion.
+
+## Initial experimental results
+
+| Measure | Reported result |
+| --- | ---: |
+| Distinct historical integers | 293 |
+| Uncompressed baseline | 10,864 bits |
+| Best reported lossless mathematical encoding | 7,905 bits |
+| Reduction | 27.24% |
+| Integers reconstructed mathematically | 236 of 293 |
+| Candidate reconstruction recipes | 25,288 |
+
+The earlier experimental record reports exact decoding of all 293 integers. The complete recipe manifest and independent archival reproduction remain future work. Exact reconstruction of finite published digit strings is not by itself proof of an identity between physical quantities or a new physical law.
+
+## Research direction
+
+- Discover mathematical relationships without assuming the physical labels.
+- Seek richer, established published representations when a quantity has too few significant digits to support an informative experiment; never manufacture measured precision.
+- Expand beyond CODATA into particle physics, astronomy, nuclear physics and spectroscopy.
+- Distinguish established identities, verified finite-integer recipes and speculative physical hypotheses.
+- Preserve unsuccessful experiments, account for model complexity and compare against matched controls.
+- Develop reusable, independently verified mathematical capabilities in Numerion.
+
+## Related projects
+
+- [Z0_AsBinary](https://github.com/lightrock/Z0_AsBinary) — original historical Z₀ and genetic-information research.
+- [Numerion](https://github.com/lightrock/numerion) — mathematical infrastructure for AI, including discovery, verification and reusable knowledge.
+- [Doctor Bones](drbones/README.md) — repository-native AI governance and project memory.
+
+This is an ongoing research project, not a completed physical theory.
