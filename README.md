@@ -32,7 +32,7 @@ This second paper investigates the historical 39-bit Z₀ as an evolving informa
 
 [HTML source](docs/Spatial_Mechanics_Pointer_Swapping_Research_Paper.html) · [Download standalone HTML](https://raw.githubusercontent.com/lightrock/physics_asbinary/main/docs/Spatial_Mechanics_Pointer_Swapping_Research_Paper.html)
 
-The third paper investigates Francom's hypothesis that processing delay produces apparent space and pointer relationships swap continuously. An explicitly defined alternating four-pointer algebra yields a diamond network, an exact cubic delay-ball growth theorem, and isotropic diffusion. Includes mathematical proofs, reproduced numerical experiments, and an executable verification appendix. The necessary algebraic assumptions and unresolved difference between the tick metric and physical Euclidean distance are stated explicitly.
+The third paper investigates Francom's hypothesis that processing delay produces apparent space and pointer relationships swap continuously. An explicitly defined alternating four-pointer algebra yields a diamond network, an exact cubic delay-ball growth theorem, and isotropic diffusion. Includes mathematical proofs, reproduced numerical experiments, and an executable verification appendix. The extended paper also proves tetrahedral averaging of unequal coupling strengths, quantifies collective synchronization, and tests the hypothesis that clumped matter consumes more processing capacity in internal communication. It reproduces an inverse-distance overhead response on a diamond network and distinguishes slow-state accumulation from genuine gravitational acceleration. The necessary algebraic and physical assumptions remain explicit.
 
 ## Initial experimental results
 
