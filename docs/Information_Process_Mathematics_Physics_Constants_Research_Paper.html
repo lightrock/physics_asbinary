@@ -46,6 +46,10 @@ h1{font-family:Georgia,serif;font-weight:normal;font-size:clamp(2.4rem,5vw,4.2re
 .z0-historical-panel{background:#fbfcfa;border:1px solid var(--line);border-radius:10px;padding:14px 8px;text-align:center;display:flex;flex-direction:column;justify-content:space-between}
 .z0-historical-panel h4{font-size:.95rem;margin:0;color:var(--accent)}
 @media(max-width:700px){.z0-four-grid{grid-template-columns:1fr}.z0-legacy-grid{font-size:clamp(12px,3.5vw,20px)!important}}
+
+.z0-prime-original{border:2px solid #125b69;background:#f0f8f6}
+.z0-four-grid .z0-legacy-grid{font-size:clamp(11px,1.5vw,19px)!important}
+@media(max-width:700px){.z0-four-grid .z0-legacy-grid{font-size:clamp(12px,3.5vw,19px)!important}}
 </style></head><body><main>
 <header><div class="kicker">Information Process Mathematics · Research paper · Working edition 0.1</div>
 <h1>Information Before Interpretation</h1>
@@ -118,6 +122,36 @@ edge   down      up       strange       gap    down     edge</div><p>Four nonove
             1   1
         0   1   0   1</pre><div class="z0-check">39 bits · seed in row order</div></div></div>
 <figcaption>All four layouts transcribed from the historical BigCalc2 screenshot supplied by the author. The two lower panels are exact bitwise complements of the panels above them at the same character positions. Reading horizontally from left to right and top to bottom gives the seed in the upper-left and lower-right panels and its complement in the other two. This does not establish how the original program intended the reverse-oriented views to be traversed: the right-hand geometry and its boundary-reading order are preserved for investigation, rather than being replaced with a guessed reversed string. The character positions were recovered visually from the screenshot, not from the original source code.</figcaption></figure>
+<h3>4.1.3. Prima facie geometry and other Pythagorean hypotenuses</h3>
+<p>Francom's observation is that the historical Z₀ integer appears to suggest its own line breaks: the two-bit ends reverse one another, the two eight-bit rows repeat, the five interior words are palindromic, and the eight outer triplets are all rotations of the same word (<code>101</code>, <code>110</code>, <code>011</code>). In a matched comparison of 39-bit integers beginning with 1, ending in 01, and containing 22 ones, the population contains 7,307,872,110 possible integers. Exhaustively constructing the Z₀-inspired repeated-word and reflection template below leaves only 53; four are prime, hence primitive Pythagorean hypotenuses because they are 1 modulo 4. Among those four, only Z₀ has all eight outer triplets in one cyclic equivalence class. A separate reproducible random sample of 10,000 distinct matched primes also found no full-template matches. This is a precise description of the striking geometry that inspired the original machine hypothesis. The next discovery experiment is to let an algorithm infer line breaks and word boundaries without supplying the Z₀ template, and see whether it independently recovers this layout.</p>
+<figure class="fig z0-four-source">
+<div class="z0-four-grid"><div class="z0-historical-panel"><h4>332,554,772,909</h4><pre class="z0-legacy-grid" aria-label="Matched prime hypotenuse 332554772909">          1   0
+011       0   1        011
+011                    011
+100   1   1   1   1    001
+        0   0   0
+011       0   1        011
+          0   1</pre><div class="z0-check">Outer triplets in different cyclic classes</div></div><div class="z0-historical-panel"><h4>368,136,127,157</h4><pre class="z0-legacy-grid" aria-label="Matched prime hypotenuse 368136127157">          1   0
+101       0   1        101
+101                    101
+001   1   1   1   1    100
+        0   0   0
+101       0   1        101
+          0   1</pre><div class="z0-check">Outer triplets in different cyclic classes</div></div><div class="z0-historical-panel z0-prime-original"><h4>376,730,313,461 — historical Z₀</h4><pre class="z0-legacy-grid" aria-label="Matched prime hypotenuse 376730313461">          1   0
+101       1   1        101
+101                    101
+110   0   0   0   0    011
+        0   0   0
+101       1   1        101
+          0   1</pre><div class="z0-check">All eight outer triplets cyclically equivalent</div></div><div class="z0-historical-panel"><h4>399,424,652,189</h4><pre class="z0-legacy-grid" aria-label="Matched prime hypotenuse 399424652189">          1   0
+111       0   0        111
+111                    111
+001   0   0   0   0    100
+        0   0   0
+111       0   0        111
+          0   1</pre><div class="z0-check">Outer triplets in different cyclic classes</div></div></div>
+<figcaption>Four prime hypotenuses satisfying the explicit geometric template, drawn using the same character coordinates as the historical forward layout. These are imposed comparison layouts, not independently discovered line breaks for the three controls. Only the original Z₀ also satisfies the outer-triplet cyclic condition.</figcaption></figure>
+<details class="z0-transcription"><summary>Reproducible definition and verification of the matched comparison</summary><p>Let X and Y be arbitrary three-bit words, M an arbitrary two-bit word, and c and d individual bits. Write R = X M X. Concatenate the seven rows 10 | R | XX | Y cccc reverse(Y) | ddd | R | 01. Enumerate all 512 choices of X, Y, M, c, d and keep words of population 22. The resulting 53 integers are distinct. Test primality; for each prime test whether Y is one of the three cyclic rotations of X. Reversal of a three-bit word preserves its cyclic class, so this last condition covers all eight outer triplets. For Z₀, M is 11 and the two repeated rows are also palindromic; the comparison template intentionally permits other values of M. The matched population size is C(36,20). The independent control sample used Python random.Random(20261216), sampling 20 distinct bit positions from 2 through 37, setting bit 38 and bit 0, rejecting composite or duplicate integers until 10,000 distinct primes were admitted (134,091 proposals). No full template was observed. Exhaustive template enumeration and sample were independently rerun on December 16, 2026. The template was derived after observing Z₀, so these counts are descriptive, not a prospective significance test.</p></details>
 <details class="z0-transcription"><summary>Earlier repository text transcription (superseded for geometry)</summary><pre class="z0-exact" aria-label="Original forward Z0 layout, preserving every space and line break">        1 0
 
 101      11      101
