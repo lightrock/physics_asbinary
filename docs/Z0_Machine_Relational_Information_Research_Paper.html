@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The Z₀ Machine — Relational Information and Discrete Gauge Geometry</title><style>
+:root{color-scheme:light;--ink:#20333b;--muted:#54666c;--line:#d6e0df;--accent:#126c70}*{box-sizing:border-box}body{margin:0;background:#f7f9f8;color:var(--ink);font:17px/1.65 Georgia,serif}main{max-width:1040px;padding:42px 28px 80px;margin:auto;background:#fff}h1{font-size:clamp(32px,5vw,54px);line-height:1.07;letter-spacing:-.035em;margin:14px 0}h2{font-size:27px;line-height:1.25;border-top:1px solid var(--line);padding-top:24px;margin-top:38px}h3{font-size:19px}a{color:var(--accent)}header{border-bottom:3px solid var(--accent);padding-bottom:22px}.kicker,.meta,nav,figcaption,th,.z0-check{font:14px/1.5 system-ui,sans-serif;color:var(--muted)}.kicker{font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}.lead{font-size:21px}.fig{margin:26px 0;padding:16px;border:1px solid var(--line);border-radius:8px;background:#fcfdfc}figcaption{margin-top:12px}table{border-collapse:collapse;width:100%;font-size:15px;margin:18px 0}th,td{padding:9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{font-weight:700;background:#edf4f3}td:last-child{font-variant-numeric:tabular-nums}code,pre{font-family:Consolas,"Courier New",monospace;font-size:.91em}pre{white-space:pre;overflow-x:auto;padding:12px;background:#eff4f3;border-radius:6px}.eq{font-family:Consolas,monospace;text-align:center;overflow-x:auto;background:#f1f6f5;padding:12px}.z0-four-grid,.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.z0-historical-panel{text-align:center;padding:12px;border:1px solid var(--line);border-radius:8px}.z0-historical-panel h4{margin:0}.z0-legacy-grid{box-sizing:content-box;width:28ch;max-width:100%;margin:18px auto;padding:0;background:transparent;text-align:left;font-family:"Courier New",monospace;font-weight:500;font-size:clamp(11px,1.7vw,19px);line-height:1.5;letter-spacing:0;font-variant-ligatures:none}.packet{display:flex;flex-wrap:wrap;gap:4px;font:16px monospace}.packet span{padding:7px;border:1px solid #b9cfcb;border-radius:3px;background:#e1f2ee}.packet .frame{background:#f6e9c9;border-color:#dbc18e}.packet .inner{background:#e6ecf8;border-color:#b8c9e8}.num{font:700 30px system-ui;color:var(--accent)}button{background:#126c70;color:white;border:0;border-radius:5px;padding:10px 15px;font:15px system-ui;cursor:pointer}svg{display:block;width:100%;height:auto}details{margin:16px 0}summary{cursor:pointer;color:var(--accent)}footer{border-top:1px solid var(--line);margin-top:35px;padding-top:16px;font-size:14px}@media(max-width:650px){main{padding:24px 15px}.z0-four-grid,.two{grid-template-columns:1fr}.z0-legacy-grid{font-size:clamp(12px,4vw,19px)}}
+</style></head><body><main><header><div class="kicker">Physics as Binary · Companion research paper · 16 December 2026</div><h1>The Z₀ Machine</h1><p class="lead">Relational information, native binary operations, discrete gauge geometry, and the hidden common mode</p><p class="meta">Allen Francom's research program · Exploratory mathematical report</p><p><a href="Information_Process_Mathematics_Physics_Constants_Research_Paper.html">Companion I: Information Before Interpretation</a> · <a href="https://github.com/lightrock/physics_asbinary">Repository</a></p></header>
+<h2>Abstract</h2><p>What if the historical binary expression of the characteristic impedance of vacuum is not a static description but an executable information structure? This investigation follows the hypothesis that three-bit words are addresses rather than gluons themselves, the other bits provide contextual or framing information, and physical phenomena could be expressions of interactions between information processes. Starting with the historical 39-bit integer 376730313461 and the simultaneous circular XOR rule, we recover an orbit of period 4095 and linear span 36, eight local address registers with contextual transitions, noncommuting boundary operations, an exact 12+24 dimensional three-rail decomposition, a finite tetrahedral symmetry embeddable in SU(3), and a globally invisible inversion mode that another machine can record. These are mathematical discoveries within the specified model. Their physical interpretation remains the research question, rather than an assumption built into the computation.</p>
+<nav><a href="#geometry">Geometry</a> · <a href="#operations">Operations</a> · <a href="#observer">Observers</a> · <a href="#rails">Three rails</a> · <a href="#ninth">Ninth mode</a> · <a href="#physics">Physics</a> · <a href="#reproduce">Reproduce</a></nav>
+<h2 id="geometry">1. The historical information architecture</h2><p>The pre-2019 SI characteristic impedance was represented in the historical research by its published significant-digit integer. Its binary expression is <code>101011110110110111000000110001011110101</code>. The integer is a prime Pythagorean hypotenuse, with legs 233635311620 and 295533873261. The author's original BigCalc2 visual grouping is important: the repeating words, reversals and central regions suggest an internal geometry. The comparison in the first paper finds four prime hypotenuses under an explicitly defined retrospective template; only this seed has eight cyclically equivalent outer triplets. The geometry is an input to the following observer experiments, not an independently derived consequence of the XOR rule.</p>
+<figure class="fig z0-four-source"><h3>Historical BigCalc2 orientation and inversion layouts</h3>
+<div class="z0-four-grid"><div class="z0-historical-panel"><h4>Upper left</h4><pre class="z0-legacy-grid" aria-label="Upper left historical layout">          1   0
+101       1   1        101
+101                    101
+110   0   0   0   0    011
+        0   0   0
+101       1   1        101
+          0   1
+</pre><div class="z0-check">39 bits · seed in row order</div></div><div class="z0-historical-panel"><h4>Upper right</h4><pre class="z0-legacy-grid" aria-label="Upper right historical layout">        0   1   0   1
+000                      010
+010                      010
+001           1          111
+              1
+001       1   1   0      100
+            0   0
+        1   0   1   0</pre><div class="z0-check">39 bits · bitwise complement in row order</div></div><div class="z0-historical-panel"><h4>Lower left</h4><pre class="z0-legacy-grid" aria-label="Lower left historical layout">          0   1
+010       0   0        010
+010                    010
+001   1   1   1   1    100
+        1   1   1
+010       0   0        010
+          1   0
+</pre><div class="z0-check">39 bits · bitwise complement in row order</div></div><div class="z0-historical-panel"><h4>Lower right</h4><pre class="z0-legacy-grid" aria-label="Lower right historical layout">        1   0   1   0
+111                      101
+101                      101
+110           0          000
+              0
+110       0   0   1      011
+            1   1
+        0   1   0   1</pre><div class="z0-check">39 bits · seed in row order</div></div></div>
+<figcaption>All four layouts transcribed from the historical BigCalc2 screenshot supplied by the author. The two lower panels are exact bitwise complements of the panels above them at the same character positions. Reading horizontally from left to right and top to bottom gives the seed in the upper-left and lower-right panels and its complement in the other two. This does not establish how the original program intended the reverse-oriented views to be traversed: the right-hand geometry and its boundary-reading order are preserved for investigation, rather than being replaced with a guessed reversed string. The character positions were recovered visually from the screenshot, not from the original source code.</figcaption></figure>
+<figure class="fig"><h3>Read the same information as a packet</h3><div class="packet"><span class="frame">10</span><span class="">101</span><span class="inner">11</span><span class="">101</span><span class="">101</span><span class="">101</span><span class="">110</span><span class="inner">0000</span><span class="">011</span><span class="inner">000</span><span class="">101</span><span class="inner">11</span><span class="">101</span><span class="frame">01</span></div><figcaption>Gold: four framing bits; green: 24 candidate address bits; blue: eleven interior bits. The reverse-oriented layout instead has four-bit prefix and suffix. These are candidate fields, not assigned physical roles.</figcaption></figure>
+<p>The TCP/IP analogy suggests instructions, addresses, payload and control information can coexist in a single word. The boundary words are reversed complements in the historical views: 10/01 or 0101/1010, interchanged upon inversion. The field contents evolve under XOR, so they are not permanent delimiters. They may instead supply context for interpreting the rest of the state.</p>
+<h2 id="operations">2. Simultaneous execution and the eight addresses</h2><p>Let R be left circular rotation by one bit on the 39-bit ring and T=I+R over GF(2), so all positions update simultaneously. The seed returns after 4095 updates without a transient. Its orbit spans 36 dimensions, not 12; a period of 2<sup>12</sup>−1 does not imply a single 12-dimensional cyclic subspace.</p>
+<p>For a contiguous three-bit word interpreted as an integer u, the incoming neighbor b produces the local map τ<sub>b</sub>(u)=u XOR ((u&lt;&lt;1) AND 7) XOR b. Each local word has two possible successors. All sixteen word/context transitions occur at each of the eight historical registers. The complete permutation closure of the two maps has 32 elements: one identity, eleven involutions and twenty order-four elements. It is (C₂)³ ⋊ C₄. Because its translation subgroup has three independent commuting involutions, it cannot embed faithfully in SU(3): commuting unitary involutions are simultaneously diagonalizable, and determinant one leaves only two independent binary signs.</p>
+<table><thead><tr><th>Address</th><th>Signed circular difference D(a,b,c)=(a−c,b−a,c−b)</th></tr></thead><tbody><tr><td><code>000</code></td><td>(0, 0, 0)</td></tr><tr><td><code>001</code></td><td>(-1, 0, 1)</td></tr><tr><td><code>010</code></td><td>(0, 1, -1)</td></tr><tr><td><code>011</code></td><td>(-1, 1, 0)</td></tr><tr><td><code>100</code></td><td>(1, -1, 0)</td></tr><tr><td><code>101</code></td><td>(0, -1, 1)</td></tr><tr><td><code>110</code></td><td>(1, 0, -1)</td></tr><tr><td><code>111</code></td><td>(0, 0, 0)</td></tr></tbody></table>
+<p>The six nonconstant words map exactly onto the A₂ roots eᵢ−eⱼ of the complexified su(3) algebra. The two uniform words map to zero, evocative of the two zero weights of the adjoint representation. This mapping alone does not recover two independent diagonal generators. With nonzero root vectors assigned to matrix units Eᵢⱼ, the commutator is [Eᵢⱼ,Eₖₗ]=δⱼₖEᵢₗ−δₗᵢEₖⱼ. Same-weight nonuniform words give root sums encoded by XOR (one-set-bit words) or complemented XOR (two-set-bit words); opposite roots give diagonal differences. Signs and amplitudes remain essential. The correspondence works for any three-bit word, and is not unique to Z₀.</p>
+<h2 id="observer">3. Observation as an interaction</h2><p>The motivating question is not whether a bit is a pion, but what information must interact with other information to make a pion-like process observable. A bit pair has signed difference −1, 0 or +1, while XOR sees only difference and AND detects joint activation. Over a closed ring, all signed nearest-neighbor differences telescope to zero. At every generation the number of 01 boundaries equals the number of 10 boundaries.</p>
+<table><tr><th>Pair</th><th>Occurrences across 4095 ticks × 39 positions</th></tr><tr><td>00</td><td>40,425</td></tr><tr><td>01</td><td>39,760</td></tr><tr><td>10</td><td>39,760</td></tr><tr><td>11</td><td>39,760</td></tr></table>
+<p>The eight address registers are represented by the diagonal bit mask P=0x1cfff0e39c, indexing bits from the least significant end. Their 24-bit readings distinguish all 4095 phases of the original orbit. This is phase observability, not proof that an arbitrary 39-bit state can be reconstructed from one reading. The discrepancy B(x)=PT(x) XOR TP(x) is supported only at the ten mask-boundary positions. There are 1001 observed signatures out of 1024 and four zero-residual phases (509, 950, 1319, 1483, zero-based). A zero residual at one instant does not imply persistent isolation. Projections are not automatically physical gauge operations; a gauge holonomy would require a specified transport law and reversible path composition.</p>
+<p>Two copies at relative phase k expose A XOR B or A AND B rather than either participant alone. At lag 1365 the observed XOR period collapses to 819 and its span to twelve dimensions. AND retains the full period and has span 38; at lag one its span is 39. Nonlinear observations can leave the linear span of either individual machine without creating independent information from nothing.</p>
+<table><tr><th>Signal</th><th>Period</th><th>GF(2) span</th></tr><tr><td>Individual seed</td><td>4095</td><td>36</td></tr><tr><td>XOR, lag 1365</td><td>819</td><td>12</td></tr><tr><td>AND, lag 1365</td><td>4095</td><td>38</td></tr><tr><td>AND, lag 1</td><td>4095</td><td>39</td></tr></table>
+<p>Earlier exploratory runs also reported phase-pair reconstruction from joint XOR/AND measurements, one-bit temporal observability and matched-seed controls. Those detailed counts are not certified in this companion's executable appendix; the main conclusions here use the independently rerun results and exact derivations.</p>
+<h2 id="rails">4. Three rails and the relative tetrahedral algebra</h2><p>The factorization 39=3×13 provides a canonical regrouping. For each triple of sites i,i+13,i+26, define p=a XOR b XOR c. The common component is (p,p,p); the relative component is (a XOR p,b XOR p,c XOR p). In operator notation C=I+R<sup>13</sup>+R<sup>26</sup>, Q=I+C. Since R<sup>39</sup>=I, C²=C, Q²=Q, CQ=0 and C+Q=I. Both projections commute with T. The relative component has even parity at every rail position without imposing any constraint on the original state.</p>
+<figure class="fig"><svg viewBox="0 0 720 226" role="img" aria-label="Three rail decomposition: 39 bits separate into common and relative information">
+<rect x="12" y="12" width="220" height="198" rx="8" fill="#eef4f3" stroke="#b5ccca"/>
+<circle cx="122" cy="105" r="27" fill="none" stroke="#126c70" stroke-width="2"/><circle cx="122" cy="78" r="2.8" fill="#126c70"/><circle cx="134.54752564518176" cy="81.09268730736333" r="2.8" fill="#126c70"/><circle cx="144.22056437912872" cy="89.6622518382588" r="2.8" fill="#126c70"/><circle cx="148.80313960064746" cy="101.74550963310628" r="2.8" fill="#126c70"/><circle cx="147.2454385525062" cy="114.57433195014846" r="2.8" fill="#126c70"/><circle cx="139.90431177250147" cy="125.20979020061974" r="2.8" fill="#126c70"/><circle cx="128.46152293576407" cy="131.2154290705034" r="2.8" fill="#126c70"/><circle cx="115.53847706423595" cy="131.2154290705034" r="2.8" fill="#126c70"/><circle cx="104.09568822749853" cy="125.20979020061974" r="2.8" fill="#126c70"/><circle cx="96.7545614474938" cy="114.57433195014846" r="2.8" fill="#126c70"/><circle cx="95.19686039935254" cy="101.74550963310627" r="2.8" fill="#126c70"/><circle cx="99.77943562087125" cy="89.66225183825881" r="2.8" fill="#126c70"/><circle cx="109.45247435481825" cy="81.09268730736333" r="2.8" fill="#126c70"/><circle cx="122" cy="105" r="50" fill="none" stroke="#a77b35" stroke-width="2"/><circle cx="122" cy="55" r="2.8" fill="#a77b35"/><circle cx="145.23615860218842" cy="60.727198717339505" r="2.8" fill="#a77b35"/><circle cx="163.14919329468282" cy="76.5967626634422" r="2.8" fill="#a77b35"/><circle cx="171.63544370490268" cy="98.97316598723386" r="2.8" fill="#a77b35"/><circle cx="168.75081213427075" cy="122.73024435212677" r="2.8" fill="#a77b35"/><circle cx="155.15613291203977" cy="142.42553740855504" r="2.8" fill="#a77b35"/><circle cx="133.9657832143779" cy="153.5470908713026" r="2.8" fill="#a77b35"/><circle cx="110.03421678562212" cy="153.5470908713026" r="2.8" fill="#a77b35"/><circle cx="88.84386708796025" cy="142.42553740855507" r="2.8" fill="#a77b35"/><circle cx="75.24918786572925" cy="122.73024435212679" r="2.8" fill="#a77b35"/><circle cx="72.3645562950973" cy="98.97316598723384" r="2.8" fill="#a77b35"/><circle cx="80.85080670531715" cy="76.59676266344225" r="2.8" fill="#a77b35"/><circle cx="98.76384139781158" cy="60.7271987173395" r="2.8" fill="#a77b35"/><circle cx="122" cy="105" r="73" fill="none" stroke="#6683b1" stroke-width="2"/><circle cx="122" cy="32" r="2.8" fill="#6683b1"/><circle cx="155.9247915591951" cy="40.361710127315675" r="2.8" fill="#6683b1"/><circle cx="182.07782221023692" cy="63.53127348862562" r="2.8" fill="#6683b1"/><circle cx="194.46774780915794" cy="96.20082234136143" r="2.8" fill="#6683b1"/><circle cx="190.25618571603528" cy="130.8861567541051" r="2.8" fill="#6683b1"/><circle cx="170.40795405157803" cy="159.6412846164904" r="2.8" fill="#6683b1"/><circle cx="139.4700434929917" cy="175.8787526721018" r="2.8" fill="#6683b1"/><circle cx="104.52995650700831" cy="175.87875267210183" r="2.8" fill="#6683b1"/><circle cx="73.59204594842197" cy="159.6412846164904" r="2.8" fill="#6683b1"/><circle cx="53.743814283964724" cy="130.88615675410512" r="2.8" fill="#6683b1"/><circle cx="49.53225219084206" cy="96.2008223413614" r="2.8" fill="#6683b1"/><circle cx="61.92217778976304" cy="63.53127348862569" r="2.8" fill="#6683b1"/><circle cx="88.07520844080491" cy="40.361710127315675" r="2.8" fill="#6683b1"/>
+<text x="122" y="195" text-anchor="middle" font-size="13">39 bits · span 36</text>
+<path d="M232 110 H280 L315 55 M280 110 L315 166" stroke="#126c70" fill="none" stroke-width="2"/>
+<rect x="315" y="15" width="390" height="85" rx="8" fill="#e8eef8" stroke="#b8c9e8"/><rect x="315" y="124" width="390" height="85" rx="8" fill="#e1f2ee" stroke="#b9cfcb"/>
+<g font-family="system-ui" fill="#20333b"><text x="334" y="42" font-size="16">Common C: period 819</text><text x="334" y="72" font-size="24" font-weight="bold">12 dimensions</text><text x="334" y="152" font-size="16">Relative Q: period 1365</text><text x="334" y="182" font-size="24" font-weight="bold">24 dimensions</text></g></svg><figcaption>Exact direct sum for the historical orbit; least common multiple of the component periods is 4095.</figcaption></figure>
+<p>The relative local states are 000, 011, 101, 110, all of which appear at each of the thirteen sites. Relative translations by even words and cyclic rail rotation generate (C₂)² ⋊ C₃ ≅ A₄, the rotational group of the tetrahedron and a finite SU(3) subgroup Δ(12). One explicit embedding sends an even word (a,b,c) to diag((-1)<sup>a</sup>,(-1)<sup>b</sup>,(-1)<sup>c</sup>) and rail rotation to a determinant-one cyclic permutation matrix. The resulting group has one identity, three involutions, and eight elements of order three.</p>
+<p>This is a genuine finite subgroup obtained from the chosen geometry, not the eight-dimensional continuous gluon algebra. The eight order-three elements must not be identified with eight gluons on numerical grounds. Rail rotation and relative translation are admitted operations in this construction, not yet shown to be autonomously executed by T. The decomposition holds for every 39-bit ring; the particular orbit spans and amplitudes depend on the seed. The 13th cyclotomic factor has degree twelve, but the 39th cyclotomic factor can supply additional degree-twelve components.</p>
+<h2 id="ninth">5. The ninth thing: what the machine cannot observe</h2><p>In standard color algebra 3⊗3̄=8⊕1. The ninth direction is the trace or identity component, invariant under conjugation. It is not a ninth QCD gluon. The SU(3) singlet is a useful comparison with the common-mode blindness of the binary derivative: T(x)=T(x XOR 1<sub>39</sub>), where 1<sub>39</sub> denotes the all-ones vector. The kernel is exactly {0,1<sub>39</sub>}. Since 39 is odd, the even-parity image is a 38-dimensional complement to the kernel, and T is a bijection on that image. The historical orbit lies in it.</p><p>Notice two distinct levels of common information: the thirteen-position rail-common component C(x), and the single globally constant direction annihilated by T. They must not be conflated. Global inversion is invisible to any sequence of T updates after the first tick, but it is detectable by an odd-weight binary measurement taken before that tick. An external receiver can capture a single differing bit as an injected XOR impulse. After injection stops, the receiver's difference evolves linearly; the orbit of T(1) has period 4095 and span 38, as independently verified here. An adjacent-difference receiver cannot distinguish the inverted source; a joint AND receiver detects it whenever the receiving bit is set. This establishes an exact mechanism by which one process remembers information another loses.</p>
+<p>The exploratory hypothesis is that the unaddressed ninth operation may be a common or relational channel rather than an extra local opcode. The analogy is not an identification of the binary global Z₂ freedom with the continuous U(1) phase of U(3). A physical model would need to derive which observables are invariant, which couplings break the blindness, and what their measurable consequences are.</p>
+<h2 id="physics">6. W/Z, pions and the question of physical interpretation</h2><p>The motivating conjecture is that the three-bit registers are indexes to operations, and the W⁺, W⁻, Z and photon might be context-dependent expressions of a shared lower-level instruction architecture. SU(3) contains embedded SU(2) subalgebras associated with opposite roots; its adjoint restricts under the corresponding SU(2)×U(1) Lie algebra as 3⊕1⊕2⊕2. This makes charged and neutral directions worth investigating, but it does not identify ordinary color gluons with electroweak bosons. The Standard Model has independent color and electroweak gauge factors, different charges, and experimentally distinguished field behavior. A successful lower-level account must reproduce these distinctions rather than erase them.</p>
+<p>Pions supply another motivating example: the isospin doublet and conjugate doublet decompose as 2⊗2̄=3⊕1. The three pion charge states are physical composite mesons; no established half-pion particle is assumed here. The proposal is that pion-like behavior could arise only in the context of interacting information structures. A binary pair's three possible signed differences suggest a candidate primitive, not the quantum pion representation, which requires amplitudes, superposition and dynamics. Similarly, a shared-state update alone does not explain quantum entanglement or permit faster-than-light signaling.</p>
+<p>There is a precise physical connection between vacuum impedance and the fine-structure constant, Z₀=2αh/e². This motivates investigating electromagnetic and electroweak coupling, but the digit string is representation-dependent: changing units, precision or numerical base can change the seed. The pre-2019 SI value was derived from then-exact μ₀ and c, not a measurement with 39 independent binary degrees of freedom. Since 2019 the SI relationship remains valid but μ₀ and impedance are not exact defined constants. A physical proposal must ultimately predict dimensionless quantities and survive legitimate representation changes.</p>
+<h2>7. Discovery program</h2><ol><li>Infer word boundaries and candidate observation masks without being told the historical Z₀ layout; compare against matched primes, other widths, and alternative physical representations.</li><li>Derive which operations actually execute under autonomous or coupled dynamics, separating admitted symmetries from generated ones.</li><li>Introduce explicit reversible couplings between common and relative modes, then test conservation, propagation, cancellation and relational phase memory.</li><li>Determine whether the native algebra yields continuous or effective SU(3) and electroweak behavior without inserting the target generators; test locality, unitarity, gauge invariance and observable predictions.</li><li>Investigate the framing bits, the wider inverse-oriented fields and the unaddressed common channel as potential context selectors. Retain negative outcomes and control distributions.</li></ol>
+<p>The working principle is that particles may be expressions of processes rather than labels on bits. The next decisive test is not a resemblance to known physics, but a novel, independently verifiable quantitative prediction produced by the machine.</p>
+<h2 id="reproduce">8. Reproducible computation</h2><p>The following self-contained JavaScript was executed to verify the core table and group results before publication. Use the button to rerun locally in a browser. The calculations use exact BigInt binary arithmetic and finite permutation closure; no libraries or network access are needed. The historical layout is retained from the first paper rather than regenerated by a diagramming system.</p><button id="run" type="button">Run exact verification</button><pre id="out">{
+  "period": 4095,
+  "rank": 36,
+  "even": true,
+  "common": [
+    819,
+    12
+  ],
+  "relative": [
+    1365,
+    24
+  ],
+  "relativeSites": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "localGroup": {
+    "1": 1,
+    "2": 11,
+    "4": 20
+  },
+  "railGroup": {
+    "1": 1,
+    "2": 3,
+    "3": 8
+  },
+  "registerTransitions": [
+    16,
+    16,
+    16,
+    16,
+    16,
+    16,
+    16,
+    16
+  ],
+  "registerReadings": 4095,
+  "boundaryPositions": 10,
+  "boundarySignatures": 1001,
+  "silent": [
+    509,
+    950,
+    1319,
+    1483
+  ],
+  "pairCounts": {
+    "10": 39760,
+    "11": 39760,
+    "01": 39760,
+    "00": 40425
+  },
+  "lag1365": {
+    "xor": [
+      819,
+      12
+    ],
+    "and": [
+      4095,
+      38
+    ]
+  },
+  "lag1AndRank": 39,
+  "impulse": [
+    4095,
+    38
+  ]
+}</pre><details><summary>Complete verification source</summary><pre>const N=39, M=(1n&lt;&lt;39n)-1n, S=376730313461n;
+const rot=(x,k)=&gt;((x&lt;&lt;BigInt(k))|(x&gt;&gt;BigInt(N-k)))&amp;M;
+const T=x=&gt;x^rot(x,1), C=x=&gt;x^rot(x,13)^rot(x,26), Q=x=&gt;x^C(x);
+const pop=x=&gt;x.toString(2).replace(/0/g,"").length;
+function orbit(x){const a=[], seen=new Map();while(!seen.has(x)){seen.set(x,a.length);a.push(x);x=T(x)}return {a,period:a.length-seen.get(x),pre:seen.get(x)}}
+function rank(xs){const b=Array(N).fill(0n);let r=0;for(let x of xs)for(let i=N-1;i&gt;=0&amp;&amp;x;i--)if(x&gt;&gt;BigInt(i)&amp;1n){if(b[i])x^=b[i];else{b[i]=x;r++;break}}return r}
+function period(a){for(let k=1;k&lt;=a.length;k++)if(a.length%k===0&amp;&amp;a.every((x,i)=&gt;x===a[(i+k)%a.length]))return k}
+const O=orbit(S).a, P=0x1cfff0e39cn, B=x=&gt;(T(x)&amp;P)^T(x&amp;P);
+function closure(gens){const id=gens[0].map((_,i)=&gt;i), a=[id],seen=new Set([id.join()]);for(let i=0;i&lt;a.length;i++)for(let g of gens){let p=a[i].map(x=&gt;g[x]),k=p.join();if(!seen.has(k)){seen.add(k);a.push(p)}}return a}
+function order(p){let q=p.slice(),k=1;while(q.some((x,i)=&gt;x!==i)){q=q.map(x=&gt;p[x]);k++}return k}
+function histogram(a){const o={};for(const x of a)o[x]=(o[x]||0)+1;return o}
+const t=b=&gt;Array.from({length:8},(_,x)=&gt;x^((x&lt;&lt;1)&amp;7)^b);
+const local=closure([t(0),t(1)]);
+const even=[0,3,5,6], rr=x=&gt;((x&lt;&lt;1)|(x&gt;&gt;2))&amp;7;
+const a4=closure([even.map(x=&gt;even.indexOf(x^3)),even.map(x=&gt;even.indexOf(rr(x)))]);
+const pair=histogram(O.flatMap(x=&gt;Array.from({length:N},(_,i)=&gt;String(Number(x&gt;&gt;BigInt(i)&amp;1n))+String(Number(x&gt;&gt;BigInt((i+1)%N)&amp;1n)))));
+const a=O.map((x,i)=&gt;x^O[(i+1365)%O.length]), b=O.map((x,i)=&gt;x&amp;O[(i+1365)%O.length]);
+const relativeSites=Array.from({length:13},(_,i)=&gt;new Set(O.map(x=&gt;{let q=Q(x);return Number(q&gt;&gt;BigInt(i)&amp;1n)*4+Number(q&gt;&gt;BigInt(i+13)&amp;1n)*2+Number(q&gt;&gt;BigInt(i+26)&amp;1n)})).size);
+const transitions=Array.from({length:39},(_,i)=&gt;i).filter(i=&gt;i&lt;=36&amp;&amp;(P&gt;&gt;BigInt(i)&amp;7n)===7n&amp;&amp;(i===0||!(P&gt;&gt;BigInt(i-1)&amp;1n))).flatMap(i=&gt;{let a=[];while(i&lt;=36&amp;&amp;(P&gt;&gt;BigInt(i)&amp;7n)===7n){a.push(i);i+=3}return a}).map(i=&gt;new Set(O.map((x,k)=&gt;Number(x&gt;&gt;BigInt(i)&amp;7n)*8+Number(O[(k+1)%O.length]&gt;&gt;BigInt(i)&amp;7n))).size);
+const result={period:O.length,rank:rank(O),even:O.every(x=&gt;pop(x)%2===0),common:[orbit(C(S)).period,rank(O.map(C))],relative:[orbit(Q(S)).period,rank(O.map(Q))],relativeSites,localGroup:histogram(local.map(order)),railGroup:histogram(a4.map(order)),registerTransitions:transitions,registerReadings:new Set(O.map(x=&gt;x&amp;P)).size,boundaryPositions:pop(P^rot(P,1)),boundarySignatures:new Set(O.map(B)).size,silent:O.flatMap((x,i)=&gt;B(x)===0n?[i]:[]),pairCounts:pair,lag1365:{xor:[period(a),rank(a)],and:[period(b),rank(b)]},lag1AndRank:rank(O.map((x,i)=&gt;x&amp;O[(i+1)%O.length])),impulse:[orbit(T(1n)).period,rank(orbit(T(1n)).a)]};
+return result;</pre></details><script>document.getElementById("run").addEventListener("click",()=>{try{const result=(function(){const N=39, M=(1n<<39n)-1n, S=376730313461n;
+const rot=(x,k)=>((x<<BigInt(k))|(x>>BigInt(N-k)))&M;
+const T=x=>x^rot(x,1), C=x=>x^rot(x,13)^rot(x,26), Q=x=>x^C(x);
+const pop=x=>x.toString(2).replace(/0/g,"").length;
+function orbit(x){const a=[], seen=new Map();while(!seen.has(x)){seen.set(x,a.length);a.push(x);x=T(x)}return {a,period:a.length-seen.get(x),pre:seen.get(x)}}
+function rank(xs){const b=Array(N).fill(0n);let r=0;for(let x of xs)for(let i=N-1;i>=0&&x;i--)if(x>>BigInt(i)&1n){if(b[i])x^=b[i];else{b[i]=x;r++;break}}return r}
+function period(a){for(let k=1;k<=a.length;k++)if(a.length%k===0&&a.every((x,i)=>x===a[(i+k)%a.length]))return k}
+const O=orbit(S).a, P=0x1cfff0e39cn, B=x=>(T(x)&P)^T(x&P);
+function closure(gens){const id=gens[0].map((_,i)=>i), a=[id],seen=new Set([id.join()]);for(let i=0;i<a.length;i++)for(let g of gens){let p=a[i].map(x=>g[x]),k=p.join();if(!seen.has(k)){seen.add(k);a.push(p)}}return a}
+function order(p){let q=p.slice(),k=1;while(q.some((x,i)=>x!==i)){q=q.map(x=>p[x]);k++}return k}
+function histogram(a){const o={};for(const x of a)o[x]=(o[x]||0)+1;return o}
+const t=b=>Array.from({length:8},(_,x)=>x^((x<<1)&7)^b);
+const local=closure([t(0),t(1)]);
+const even=[0,3,5,6], rr=x=>((x<<1)|(x>>2))&7;
+const a4=closure([even.map(x=>even.indexOf(x^3)),even.map(x=>even.indexOf(rr(x)))]);
+const pair=histogram(O.flatMap(x=>Array.from({length:N},(_,i)=>String(Number(x>>BigInt(i)&1n))+String(Number(x>>BigInt((i+1)%N)&1n)))));
+const a=O.map((x,i)=>x^O[(i+1365)%O.length]), b=O.map((x,i)=>x&O[(i+1365)%O.length]);
+const relativeSites=Array.from({length:13},(_,i)=>new Set(O.map(x=>{let q=Q(x);return Number(q>>BigInt(i)&1n)*4+Number(q>>BigInt(i+13)&1n)*2+Number(q>>BigInt(i+26)&1n)})).size);
+const transitions=Array.from({length:39},(_,i)=>i).filter(i=>i<=36&&(P>>BigInt(i)&7n)===7n&&(i===0||!(P>>BigInt(i-1)&1n))).flatMap(i=>{let a=[];while(i<=36&&(P>>BigInt(i)&7n)===7n){a.push(i);i+=3}return a}).map(i=>new Set(O.map((x,k)=>Number(x>>BigInt(i)&7n)*8+Number(O[(k+1)%O.length]>>BigInt(i)&7n))).size);
+const result={period:O.length,rank:rank(O),even:O.every(x=>pop(x)%2===0),common:[orbit(C(S)).period,rank(O.map(C))],relative:[orbit(Q(S)).period,rank(O.map(Q))],relativeSites,localGroup:histogram(local.map(order)),railGroup:histogram(a4.map(order)),registerTransitions:transitions,registerReadings:new Set(O.map(x=>x&P)).size,boundaryPositions:pop(P^rot(P,1)),boundarySignatures:new Set(O.map(B)).size,silent:O.flatMap((x,i)=>B(x)===0n?[i]:[]),pairCounts:pair,lag1365:{xor:[period(a),rank(a)],and:[period(b),rank(b)]},lag1AndRank:rank(O.map((x,i)=>x&O[(i+1)%O.length])),impulse:[orbit(T(1n)).period,rank(orbit(T(1n)).a)]};
+return result;})();document.getElementById("out").textContent=JSON.stringify(result,null,2)}catch(e){document.getElementById("out").textContent=String(e)}});</script>
+<h2>References and research provenance</h2><ol><li>Francom, historical <a href="https://github.com/lightrock/Z0_AsBinary">Z0_AsBinary research archive</a>, including the BigCalc2 geometry.</li><li><a href="Information_Process_Mathematics_Physics_Constants_Research_Paper.html">Information Before Interpretation</a>, first companion paper, 2026.</li><li>NIST, <a href="https://physics.nist.gov/cuu/Constants/alpha.html">The fine-structure constant</a>.</li><li>Particle Data Group, <a href="https://pdg.lbl.gov/">Review of Particle Physics</a>, reviews of quantum chromodynamics, electroweak theory and mesons.</li><li><a href="https://academic.oup.com/ptep/article/2017/5/053A03/3852553">GAP listing of the finite subgroups of U(3) of order smaller than 2000</a>, Progress of Theoretical and Experimental Physics (2017), 053A03.</li><li><a href="https://groups.qft.org/atlas/groups/su-3/">Groups for Physics: SU(3)</a>, representation reference.</li></ol><footer>Exploratory report, 16 December 2026. Mathematical results are conditional on the specified information representation and update rule; physical identifications remain hypotheses. <a href="https://github.com/lightrock/numerion">Numerion</a> is the companion mathematical discovery infrastructure.</footer></main></body></html>
