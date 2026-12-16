@@ -1,0 +1,631 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Spatial Mechanics II — Computational Overhead, Emergent Attraction, Binding and Collapse</title>
+<style>:root{--ink:#20333b;--muted:#52666c;--accent:#126c70;--line:#d4e0df;color-scheme:light}*{box-sizing:border-box}body{margin:0;background:#f4f8f7;color:var(--ink);font:17px/1.67 Georgia,serif}main{max-width:1000px;margin:auto;background:white;padding:42px 32px 70px}header{border-bottom:3px solid var(--accent);padding-bottom:22px}.kicker,.meta,nav,figcaption,th,.small{font:14px/1.5 system-ui,sans-serif;color:var(--muted)}.kicker{font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}h1{font-size:clamp(36px,6vw,60px);line-height:1.06;letter-spacing:-.04em;margin:12px 0}h2{font-size:27px;line-height:1.25;border-top:1px solid var(--line);padding-top:22px;margin-top:38px}h3{font-size:20px}a{color:var(--accent)}.lead{font-size:22px;line-height:1.4}.eq{font:19px/1.7 "Cambria Math","STIX Two Math",Georgia,serif;text-align:center;overflow-x:auto;background:#f0f6f5;padding:12px;border-radius:5px;margin:16px 0}.theorem{border-left:3px solid var(--accent);padding:4px 16px;background:#f7faf9;margin:20px 0}figure{margin:24px 0;padding:16px;border:1px solid var(--line);border-radius:8px}svg{width:100%;height:auto;display:block}figcaption{margin-top:10px}table{border-collapse:collapse;width:100%;font-size:15px;margin:18px 0}th,td{padding:9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{background:#edf4f3;font-weight:700}td{font-variant-numeric:tabular-nums}pre{overflow:auto;background:#eff4f3;padding:14px;border-radius:5px;font:13px/1.5 Consolas,monospace}button{background:var(--accent);color:#fff;padding:10px 16px;border:0;border-radius:5px;font:15px system-ui;cursor:pointer}summary{cursor:pointer;color:var(--accent)}footer{margin-top:32px;border-top:1px solid var(--line);padding-top:16px;font-size:14px}@media(max-width:650px){main{padding:24px 15px}th,td{padding:6px;font-size:13px}.eq{font-size:17px}}</style></head><body><main>
+<header><div class="kicker">Physics as Binary · Research paper IV · December 16, 2026</div><h1>Spatial Mechanics II</h1><p class="lead">Computational overhead, emergent attraction, binding and collapse</p><p class="meta">Allen Francom's research program · Exploratory mathematical report</p><p><a href="Spatial_Mechanics_Pointer_Swapping_Research_Paper.html">Spatial Mechanics I</a> · <a href="Z0_Machine_Relational_Information_Research_Paper.html">The Z₀ Machine</a> · <a href="Information_Process_Mathematics_Physics_Constants_Research_Paper.html">Information Before Interpretation</a></p></header>
+<h2>Abstract</h2><p>Spatial Mechanics I constructs an operational three-dimensional diamond network from an alternating four-pointer algebra and investigates the relationship between processing delay and apparent space. We now ask how such information processes might organize collectively. Francom's hypothesis is that clumped participants must communicate more internally, leaving less capacity for distant pointer activity. We separate clock rates, bilateral workloads, routing preferences and stationary occupancy, then formalize an identical-participant mass-exchange process with positive feedback from communication pairs and a saturation threshold. A reversible occupancy law yields exact finite-population probabilities and a grand-canonical prediction for capped feedback. An independent 45-run experiment from uniform initial conditions reproduces the finite-clump regime and distinguishes it from strongly concentrated, slowly mixing uncapped dynamics. At 128 sites and 128 capacity units, the uncapped equilibrium assigns probability 0.999999519 to one site containing at least 90% of the units. The results establish statistical clustering and computational concentration in the specified model, not physical gravitational binding or black holes.</p>
+<nav><a href="#clocks">Clocks</a> · <a href="#work">Work and capacity</a> · <a href="#model">Model</a> · <a href="#equilibrium">Proof</a> · <a href="#results">Experiments</a> · <a href="#collapse">Collapse</a> · <a href="#verify">Reproduction</a></nav>
+<h2>1. The communication-overhead hypothesis</h2><p>Francom's motivating statement is simple: the more mass is clumped together, the more talking its constituents have to do, and the less time they have to play far pointer. Attraction and repulsion may be consequences of rate differences, sticky pointer relationships or conflicting demands. Gravity is conjectured to be a comparatively weak consequence of shared computational overhead. This is an extension of the earlier proposal that apparent distance is a property of interaction processing, not an independent spatial container.</p>
+<div class="eq">Bᵢ = Iᵢ + Fᵢ, &nbsp; aᵢ = Fᵢ/Bᵢ.</div>
+<p>In this illustrative budget, Bᵢ is total processing capacity, Iᵢ is internal work, Fᵢ is capacity remaining for distant interactions, and aᵢ is a dimensionless rate. The identity is accounting, not a physical force law. Actual service rates can depend on priorities and resource sharing. A pair count M(M−1)/2 is not a conserved energy source; unlimited pair demand eventually exceeds a finite per-participant budget. Saturation is a candidate remedy.</p>
+<h2 id="clocks">2. Fast, slow and the observer's own clock</h2><p>Neither “slow means far” nor “slow means near” is assumed a priori. If machine i executes aᵢ internal ticks per reference interval and machine j must perform wᵢⱼ work units to respond, the waiting observation in i's own ticks is Dᵢⱼ=wᵢⱼaᵢ/aⱼ. Reversing the clock-rate interpretation exchanges these ratios. When the workload is symmetric, the geometric mean removes both clock rates:</p>
+<div class="eq"><math display="block"><mrow><msub><mi>d</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>=</mo><msqrt><mrow><msub><mi>D</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><msub><mi>D</mi><mrow><mi>j</mi><mi>i</mi></mrow></msub></mrow></msqrt><mo>=</mo><msub><mi>w</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub></mrow></math></div>
+<table><tr><th>Pair</th><th>Forward observation</th><th>Reverse observation</th><th>Recovered workload</th></tr><tr><td>A–B</td><td>2</td><td>0.5</td><td>1</td></tr><tr><td>B–C</td><td>2</td><td>0.5</td><td>1</td></tr><tr><td>A–C</td><td>8</td><td>0.5</td><td>2</td></tr></table><p class="small">Rates A=1, B=1/2, C=1/4; symmetric workloads wAB=wBC=1, wAC=2. This is an exact example, not a physical measurement.</p>
+<p>The ratio aᵢ/aⱼ telescopes around any closed cycle of constant rates. Thus these ratios alone have no nontrivial loop holonomy. If rates vary during interaction or workloads are asymmetric, the simple cancellation need not hold. A recovered workload is not automatically a metric: triangle inequalities and other consistency conditions require additional structure. This observation law separates the clock convention from the operational relationship.</p>
+<h2 id="work">3. Work, capacity and the direction of exchange</h2><p>Overhead-induced slowing alone is insufficient for attraction. For a regular symmetric graph with pointer jumps qᵢⱼ=aᵢ/degree, a stationary distribution has πᵢ∝1/aᵢ. A slow site retains visitors longer without changing their sequence of jump destinations. If the rate is changed to qᵢⱼ=aᵢaⱼ<sup>p</sup>/degree, detailed balance gives πᵢ∝aᵢ<sup>p−1</sup>. For p=−1,0,1 the resulting occupancy contrast is respectively quadratic, linear and absent in the inverse rate contrast. None by itself establishes inertial gravitational acceleration.</p>
+<p>Earlier exploratory queue experiments considered outstanding work and available processing capacity as opposite sides of a transaction. A pending job may be exported to spare capacity, or an available processor may follow a request toward the job. Both possibilities arise from a single budget mismatch. A mutual handshake that uses the same amount of capacity in both directions need not show a directional preference. Preliminary conversational experiments reported inward assistance, outward work transfer, temporary aggregation, dispersal after a workload pulse, and positive-feedback concentrations. Their complete original executable logs and queue definitions were not archived, so those numerical claims are not used as certified evidence here. The next sections independently reproduce the essential concentration phenomenon using a fully specified conservative model.</p>
+<figure><svg viewBox="0 0 700 175" role="img" aria-label="Work flows from overloaded site to spare capacity, or assistance flows in the reverse direction"><rect x="20" y="20" width="230" height="125" rx="8" fill="#f5e9d4" stroke="#cba66c"/><rect x="450" y="20" width="230" height="125" rx="8" fill="#e1f2ee" stroke="#97bdb7"/><g font-family="system-ui" fill="#20333b" text-anchor="middle"><text x="135" y="55" font-size="17" font-weight="bold">Pending work</text><text x="135" y="85" font-size="14">More communication</text><text x="135" y="107" font-size="14">Less spare capacity</text><text x="565" y="55" font-size="17" font-weight="bold">Available help</text><text x="565" y="85" font-size="14">Fewer pending jobs</text><text x="565" y="107" font-size="14">Spare capacity</text><text x="350" y="38" font-size="13">Export work</text><text x="350" y="135" font-size="13">Send help</text></g><path d="M260 55H440L430 47M440 55L430 63" fill="none" stroke="#ad7d33" stroke-width="2.5"/><path d="M440 113H260L270 105M260 113L270 121" fill="none" stroke="#137975" stroke-width="2.5"/></svg><figcaption>Two possible responses to the same communication-budget imbalance. The direction depends on what is transferred.</figcaption></figure>
+<h2 id="model">4. A conservative pointer-exchange model</h2><p>Let G=(V,E) be the finite periodic diamond graph constructed from three formal cell counters and a two-valued layer in Spatial Mechanics I. Each vertex has four undirected neighbors; no extra geometric distance or inverse-square force is introduced. Occupancy nᵢ∈ℕ₀ records indistinguishable capacity units at a site. There are M units and |V| sites, with ∑nᵢ=M conserved. Here M is a count, not measured mass. Every unit follows the same local rule.</p>
+<p>Internal communication opportunities grow as the number of possible pairs, until an imposed effective saturation threshold K. Define the destination weight</p>
+<div class="eq"><math display="block"><mrow><mi>W</mi><mo>(</mo><mi>n</mi><mo>)</mo><mo>=</mo><mn>1</mn><mo>+</mo><mi>β</mi><mfrac><mrow><mi>k</mi><mo>(</mo><mi>k</mi><mo>−</mo><mn>1</mn><mo>)</mo></mrow><mn>2</mn></mfrac><mo>,</mo><mspace width="1em"/><mi>k</mi><mo>=</mo><mi>min</mi><mo>(</mo><mi>n</mi><mo>,</mo><mi>K</mi><mo>)</mo></mrow></math></div>
+<p>β≥0 controls preference for sites with communication partners. K=∞ leaves feedback unbounded. Choose one of the M units uniformly, choose one of its four pointers uniformly, and accept a proposed move i→j with probability</p>
+<div class="eq">A(nᵢ,nⱼ)=W(nⱼ)/[W(nⱼ)+W(nᵢ−1)] .</div>
+<p>This is a bounded, reversible Barker-type acceptance rule. Rejected proposals represent a tick with no net relocation; participants are still processing. The acceptance test compares potential demand at the destination with demand left at the origin. It is an explicit phenomenological scheduling rule, not a rule independently derived from Z₀. No permanent helper class exists. The simulation tracks labeled unit locations only to sample individual moves; the mathematical state is occupancy. One sweep comprises M attempted updates; the sweep count is a computational reference, not an assumed observable physical clock.</p>
+<h2 id="equilibrium">5. Exact equilibrium: a product-weight theorem</h2>
+<div class="theorem"><strong>Theorem.</strong> On a finite connected regular undirected graph, the above chain has a unique stationary distribution on occupancy configurations of total M, given by π(n)=Z<sub>V,M</sub><sup>−1</sup>∏f(nᵢ), where f(0)=1 and f(n)=∏<sub>j=0</sub><sup>n−1</sup>W(j)/n!.</div>
+<p><strong>Proof.</strong> The probability of proposing and accepting the move from occupations (a,b) to (a−1,b+1) is aW(b)/[4M(W(b)+W(a−1))]. The reverse probability has numerator (b+1)W(a−1) and exactly the same denominator. Their ratio is</p>
+<div class="eq">P(n→n′)/P(n′→n) = a W(b)/[(b+1) W(a−1)] = f(a−1)f(b+1)/[f(a)f(b)].</div>
+<p>This is the detailed-balance ratio. All weights are strictly positive, so every occupancy configuration is accessible by a finite sequence of moves. Rejections give self-loops and hence aperiodicity. Normalization on a finite state space yields the unique equilibrium. ∎</p>
+<p>The same product-weight distribution holds for continuous-time edge rates proportional to nᵢW(nⱼ) on a symmetric graph. That alternative changes kinetics and may have much faster condensation. Neither kinetic realization should be conflated with the earlier unarchived queue experiments. These processes are related to established misanthrope, target and inclusion models in stochastic mass transport. The particular quadratic capped communication weight is the model chosen for this research.</p>
+<h3>5.1 Finite-population calculation</h3><p>Define Z<sub>v,m</sub> recursively by Z<sub>0,0</sub>=1, Z<sub>0,m</sub>=0 for positive m, and</p>
+<div class="eq">Z<sub>v,m</sub> = ∑<sub>k=0</sub><sup>m</sup> f(k) Z<sub>v−1,m−k</sub>, &nbsp; Pr(n₁=k)=f(k)Z<sub>v−1,m−k</sub>/Z<sub>v,m</sub>.</div>
+<p>This gives the exact equilibrium law independent of mixing time. We evaluate it numerically in logarithmic arithmetic; the recursion is exact, the numerical probabilities have floating-point rounding. The fraction of capacity in sites of occupation at least four is (v/m)∑<sub>k≥4</sub> k Pr(n₁=k). For a threshold k₀&gt;m/2, at most one site meets it; the probability of such a site is v∑<sub>k≥k₀</sub>Pr(n₁=k).</p>
+<h3>5.2 Capped grand-canonical law</h3><p>For a finite K, W eventually equals the constant W(K). The generating function F(z)=∑f(n)zⁿ is entire, since f(n+1)/f(n)=W(n)/(n+1) tends to zero. The independent-site law is</p>
+<div class="eq">p<sub>z</sub>(n)=zⁿ f(n)/F(z), &nbsp; ρ=zF′(z)/F(z).</div>
+<p>Choose z&gt;0 to match the desired mean occupation ρ. Conditioning the independent law on total M recovers the finite stationary law exactly. In the large-population fixed-density limit the one-site law approaches the grand-canonical law (standard equivalence of ensembles for these light-tailed weights). Above K, the probability ratio is zW(K)/(n+1): a Poisson-like tail. Thus the cap is not a hard occupancy limit, but a characteristic clump-size scale. In the independent ensemble, maxima can still grow with system size, sublinearly, and an extensive single-site condensate is suppressed. Finite canonical sites have correlations through the conservation constraint; use the finite recursion for small-system accuracy.</p>
+<h2 id="results">6. Independent computational experiments</h2><p>We constructed periodic diamond graphs of 2L³ sites for L=4,6,8, each with one unit initially at every site. All five configurations were run with three deterministic xorshift32 seeds (20261217–20261219): 45 runs in total, each 3,000 sweeps, measuring every 20 sweeps during the final 1,000. There is no external workload pulse, preferred site or initial clump. The conservation assertion passes in every run. The parameters are explicit replications of the mathematical occupancy model, not an assertion that the earlier queue simulator had identical rates.</p>
+<table><thead><tr><th>Population</th><th>Feedback</th><th>Mean largest site</th><th>Capacity in sites ≥4</th><th>Accepted moves</th></tr></thead><tbody><tr><td>128</td><td>Gas-like</td><td>4.49</td><td>8.06%</td><td>50.00%</td></tr><tr><td>128</td><td>Weak feedback</td><td>7.55</td><td>19.84%</td><td>47.25%</td></tr><tr><td>128</td><td>Capped, K=8</td><td>16.94</td><td>59.01%</td><td>25.64%</td></tr><tr><td>128</td><td>Capped, K=16</td><td>31.27</td><td>77.92%</td><td>12.63%</td></tr><tr><td>128</td><td>Uncapped</td><td>87.12</td><td>97.09%</td><td>4.21%</td></tr><tr><td>432</td><td>Gas-like</td><td>5.08</td><td>7.94%</td><td>50.00%</td></tr><tr><td>432</td><td>Weak feedback</td><td>9.62</td><td>19.57%</td><td>47.03%</td></tr><tr><td>432</td><td>Capped, K=8</td><td>18.62</td><td>58.99%</td><td>25.59%</td></tr><tr><td>432</td><td>Capped, K=16</td><td>34.85</td><td>78.24%</td><td>12.16%</td></tr><tr><td>432</td><td>Uncapped</td><td>84.33</td><td>94.87%</td><td>4.37%</td></tr><tr><td>1,024</td><td>Gas-like</td><td>5.55</td><td>7.92%</td><td>50.00%</td></tr><tr><td>1,024</td><td>Weak feedback</td><td>11.13</td><td>19.85%</td><td>46.96%</td></tr><tr><td>1,024</td><td>Capped, K=8</td><td>20.54</td><td>59.30%</td><td>25.71%</td></tr><tr><td>1,024</td><td>Capped, K=16</td><td>37.89</td><td>77.78%</td><td>12.46%</td></tr><tr><td>1,024</td><td>Uncapped</td><td>89.29</td><td>95.50%</td><td>4.23%</td></tr></tbody></table>
+<figure><svg viewBox="0 0 720 310" role="img" aria-label="Mean largest clump for three populations, five feedback conditions"><g font-family="system-ui" font-size="12" fill="#53666a"><line x1="70" x2="700" y1="245" y2="245" stroke="#dbe5e4"/><text x="61" y="249" text-anchor="end">0</text><line x1="70" x2="700" y1="195" y2="195" stroke="#dbe5e4"/><text x="61" y="199" text-anchor="end">25</text><line x1="70" x2="700" y1="145" y2="145" stroke="#dbe5e4"/><text x="61" y="149" text-anchor="end">50</text><line x1="70" x2="700" y1="95" y2="95" stroke="#dbe5e4"/><text x="61" y="99" text-anchor="end">75</text><line x1="70" x2="700" y1="45" y2="45" stroke="#dbe5e4"/><text x="61" y="49" text-anchor="end">100</text><text x="172" y="266" text-anchor="middle">128 participants</text><text x="382" y="266" text-anchor="middle">432 participants</text><text x="592" y="266" text-anchor="middle">1024 participants</text></g><rect x="92" y="236.02666666666667" width="26" height="8.973333333333333" fill="#819299"/><rect x="124" y="229.89333333333335" width="26" height="15.106666666666667" fill="#8c77a7"/><rect x="156" y="211.12" width="26" height="33.879999999999995" fill="#137975"/><rect x="188" y="182.46666666666667" width="26" height="62.53333333333333" fill="#b17b30"/><rect x="220" y="70.75999999999999" width="26" height="174.24" fill="#aa4949"/><rect x="302" y="234.84" width="26" height="10.16" fill="#819299"/><rect x="334" y="225.76" width="26" height="19.24" fill="#8c77a7"/><rect x="366" y="207.76" width="26" height="37.24" fill="#137975"/><rect x="398" y="175.29333333333335" width="26" height="69.70666666666666" fill="#b17b30"/><rect x="430" y="76.33333333333334" width="26" height="168.66666666666666" fill="#aa4949"/><rect x="512" y="233.89333333333335" width="26" height="11.106666666666667" fill="#819299"/><rect x="544" y="222.73333333333335" width="26" height="22.266666666666666" fill="#8c77a7"/><rect x="576" y="203.92000000000002" width="26" height="41.08" fill="#137975"/><rect x="608" y="169.2266666666667" width="26" height="75.77333333333333" fill="#b17b30"/><rect x="640" y="66.42666666666665" width="26" height="178.57333333333335" fill="#aa4949"/><g font-family="system-ui" font-size="11" fill="#20333b"><rect x="12" y="286" width="10" height="10" fill="#819299"/><text x="26" y="295">Gas-like</text><rect x="153" y="286" width="10" height="10" fill="#8c77a7"/><text x="167" y="295">Weak feedback</text><rect x="294" y="286" width="10" height="10" fill="#137975"/><text x="308" y="295">Capped, K=8</text><rect x="435" y="286" width="10" height="10" fill="#b17b30"/><text x="449" y="295">Capped, K=16</text><rect x="576" y="286" width="10" height="10" fill="#aa4949"/><text x="590" y="295">Uncapped</text></g></svg><figcaption>Final-window mean maximum occupancy, averaged across three runs. The uncapped dynamics are strongly concentrated but have not equilibrated; their largest-site sizes should not be interpreted as equilibrium predictions. No spatial coordinates entered the update rule.</figcaption></figure>
+<p>At density one, the finite and grand-canonical predictions can be compared against the independent simulation. All reported percentages use the fraction of units, not the fraction of sites, in occupation ≥4.</p>
+<table><tr><th>Feedback</th><th>Grand-canonical</th><th>Finite equilibrium, 128</th><th>Simulation, 128</th><th>Simulation, 1,024</th></tr><tr><td>Gas-like</td><td>8.03%</td><td>7.81%</td><td>8.06%</td><td>7.92%</td></tr><tr><td>Weak feedback</td><td>19.97%</td><td>19.38%</td><td>19.84%</td><td>19.85%</td></tr><tr><td>Capped, K=8</td><td>59.24%</td><td>58.98%</td><td>59.01%</td><td>59.30%</td></tr><tr><td>Capped, K=16</td><td>76.69%</td><td>76.18%</td><td>77.92%</td><td>77.78%</td></tr><tr><td>Uncapped</td><td>Not normalizable</td><td>98.39%</td><td>97.09%</td><td>95.50%</td></tr></table>
+<p>Gas-like behavior agrees with the Poisson control (grand-canonical density one). Increasing β produces stronger statistical clustering. At K=8 the largest-site mean remains about 17–21 across an eightfold population increase; at K=16 it is about 31–38. These are empirical ranges, not exact size bounds. Neither the table nor the reversible equilibrium proof establishes that the same individual units stay together permanently. A clump may be a statistically maintained concentration whose membership constantly changes.</p>
+<h2 id="collapse">7. Uncapped feedback and computational concentration</h2><p>For β&gt;0 and K=∞, f(n+1)/f(n)=W(n)/(n+1)∼βn/2. The grand-canonical series F(z) has radius of convergence zero. This is a rigorous obstruction to using the finite-fugacity ensemble; it is not by itself a complete thermodynamic-limit condensation theorem. The finite canonical law still exists. At v=m=128, direct evaluation of the partition recurrence gives:</p>
+<table><tr><th>Feedback</th><th>Probability one site holds &gt;50%</th><th>Probability one site holds ≥90%</th></tr><tr><td>Gas-like</td><td>1.9945134e-98</td><td>1.0128723e-226</td></tr><tr><td>Weak feedback</td><td>1.1233854e-46</td><td>3.1800729e-129</td></tr><tr><td>Capped, K=8</td><td>5.0854873e-27</td><td>5.6238049e-83</td></tr><tr><td>Capped, K=16</td><td>8.4220639e-9</td><td>9.3700739e-38</td></tr><tr><td>Uncapped</td><td>1.0000000e+0</td><td>9.9999952e-1</td></tr></table>
+<p>The uncapped finite equilibrium is overwhelmingly concentrated. The local Monte Carlo experiment has not necessarily reached it: at 1,024 units its largest-site mean is 89.29, although 95.50% of units occupy sites with at least four units. Several large clusters can coexist for long times. The acceptance rate is low, and local coarsening is slow. The equilibrium calculation therefore provides a stronger indication of concentration than extrapolating the simulation. Changing to an unbounded-rate kinetic rule would change the time scale, not the equilibrium weight.</p>
+<p>In the proposed physical interpretation, a dense group creates more internal communication, attracts capacity, and potentially reduces available distant processing. But the present chain implements only the attraction feedback; it does not separately account for finite service queues or energy. Its accepted-move fraction is a proxy for mobility, not a measurement of far-pointer capacity. The term computational collapse denotes concentration of the conserved units, not a physical singularity, horizon or black hole.</p>
+<h2>8. Four collective behaviors and their limitations</h2><table><tr><th>Regime</th><th>Meaning within this program</th><th>Evidence</th></tr><tr><td>Gas-like</td><td>Dispersal with ordinary occupancy fluctuations</td><td>Poisson limit and simulation control</td></tr><tr><td>Temporary attraction</td><td>Capacity follows pending communication and can disperse afterward</td><td>Earlier exploratory queues; a reproducible autonomous queue implementation remains open</td></tr><tr><td>Finite clumping</td><td>Saturated preference sustains statistical concentrations</td><td>Exact equilibrium and independent simulations</td></tr><tr><td>Collapse</td><td>Uncapped superlinear preference concentrates conserved capacity</td><td>Finite equilibrium calculation; slow kinetic coarsening</td></tr></table>
+<p>These are operational descriptions, not four proven sharp thermodynamic phases. With finite K the grand-canonical law is analytic for positive finite fugacity; the changes in finite-clump statistics may be crossovers rather than phase transitions. For β=0 the unbounded threshold has no effect. The saturated model is an exact existence example of a mechanism that avoids a finite-population monopoly without requiring an externally imposed repulsive spatial force.</p>
+<h2>9. From occupancy to a physical theory: next experiments</h2><p>The research objective is to derive rather than install the rate, preference and saturation laws. Couple autonomous tetrahedral participants that each possess a finite work budget, exchange pointer addresses without gaps, and track incoming requests and completed work using their own clocks. Measure reciprocal workloads, queue stability, capacity conservation, effective distance, diffusion, conditional drift and actual membership lifetimes. Explicitly compare the reverse fast/slow interpretation, work-export and helper-import rules, and symmetric service. Investigate whether saturation arises from finite address space, contention or bounded rate, rather than an externally selected K.</p>
+<p>In particular, a model of binding must identify a persistent object, not merely an occupancy peak; a model of gravity must recover universally coupled inertial motion, conserved mass-energy, the equivalence principle and appropriate relativistic geometry. The earlier inverse-distance overhead Green function is an additional mathematical ingredient, but it is not derived from this occupancy chain. Neither that Green function nor the present equilibrium law proves that computational overhead is gravity. The connection to the original 39-bit Z₀ machine remains a motivating, unproved hypothesis.</p>
+<h2 id="verify">10. Executable reproduction</h2><p>The complete verification code below was executed for this publication. The first button recomputes the four finite-K grand-canonical laws (cutoff n=300) and all five finite 128-site equilibria using log-sum-exp. The second runs the 45 simulations; it may temporarily block the browser while computing. All numbers above were generated from these routines. No libraries or network access are needed.</p><p><button id="eq" type="button">Verify equilibrium</button> <button id="sim" type="button">Rerun 45 simulations</button></p><pre id="out">Select an experiment.</pre><details><summary>Complete JavaScript source</summary><pre>function weight(n,beta,K){
+  let k=Math.min(n,K);return 1+beta*k*(k-1)/2;
+}
+function experiment(L,beta,K,seed){
+  const V=2*L**3,M=V;
+  const idx=(a,b,c,s)=&gt;2*((((a+L)%L)*L+(b+L)%L)*L+(c+L)%L)+s;
+  const adj=Array.from({length:V},()=&gt;[]);
+  for(let a=0;a&lt;L;a++)for(let b=0;b&lt;L;b++)for(let c=0;c&lt;L;c++)
+  for(const [i,j,k] of [[0,0,0],[1,0,0],[0,1,0],[0,0,1]]){
+    let u=idx(a,b,c,0),v=idx(a+i,b+j,c+k,1);
+    adj[u].push(v);adj[v].push(u);
+  }
+  let x=seed&gt;&gt;&gt;0;
+  function rand(){x^=x&lt;&lt;13;x^=x&gt;&gt;&gt;17;x^=x&lt;&lt;5;return(x&gt;&gt;&gt;0)/4294967296}
+  const n=new Int32Array(V).fill(1),pos=Int32Array.from({length:M},(_,i)=&gt;i);
+  const W=Array.from({length:M+1},(_,j)=&gt;weight(j,beta,K));
+  let max=0,frac=0,accept=0,samples=0;
+  for(let t=0;t&lt;3000;t++){
+    for(let j=0;j&lt;M;j++){
+      let p=Math.floor(rand()*M),u=pos[p],v=adj[u][Math.floor(rand()*4)];
+      let a=W[n[v]],b=W[n[u]-1];
+      if(rand()&lt;a/(a+b)){n[u]--;n[v]++;pos[p]=v;accept++}
+    }
+    if(t&gt;=2000&amp;&amp;t%20===0){
+      let m=0,f=0;
+      for(let y of n){m=Math.max(m,y);if(y&gt;=4)f+=y}
+      max+=m;frac+=f/M;samples++;
+    }
+  }
+  if(n.reduce((s,v)=&gt;s+v,0)!==M)throw Error("Conservation failed");
+  return [max/samples,frac/samples,accept/(3000*M)];
+}
+function grand(beta,K,rho=1){
+  if(!Number.isFinite(K)&amp;&amp;beta&gt;0)throw Error("No positive fugacity");
+  const logs=[0];
+  for(let n=1;n&lt;=300;n++)logs.push(logs[n-1]+Math.log(weight(n-1,beta,K))-Math.log(n));
+  function at(logz){
+    let a=logs.map((x,n)=&gt;x+n*logz),m=Math.max(...a),p=a.map(x=&gt;Math.exp(x-m));
+    let z=p.reduce((x,y)=&gt;x+y);p=p.map(x=&gt;x/z);
+    return {mean:p.reduce((s,x,n)=&gt;s+n*x,0),fraction:p.reduce((s,x,n)=&gt;s+(n&gt;=4?n*x:0),0)/rho,tail:p[300]};
+  }
+  let lo=-20,hi=5;
+  for(let i=0;i&lt;80;i++){let m=(lo+hi)/2;if(at(m).mean&gt;rho)hi=m;else lo=m}
+  return {...at((lo+hi)/2),z:Math.exp((lo+hi)/2)};
+}
+function canonical(V,M,beta,K){
+  const f=[0];
+  for(let n=1;n&lt;=M;n++)f.push(f[n-1]+Math.log(weight(n-1,beta,K))-Math.log(n));
+  const add=(a,b)=&gt;a===-Infinity?b:b===-Infinity?a:Math.max(a,b)+Math.log1p(Math.exp(-Math.abs(a-b)));
+  let d=Array(M+1).fill(-Infinity);d[0]=0;
+  for(let v=1;v&lt;V;v++){
+    let e=Array(M+1).fill(-Infinity);
+    for(let n=0;n&lt;=M;n++)for(let k=0;k&lt;=n;k++)e[n]=add(e[n],f[k]+d[n-k]);
+    d=e;
+  }
+  let z=-Infinity;for(let n=0;n&lt;=M;n++)z=add(z,f[n]+d[M-n]);
+  let p=f.map((x,n)=&gt;Math.exp(x+d[M-n]-z));
+  return {sum:p.reduce((s,x)=&gt;s+x,0),fraction:p.reduce((s,x,n)=&gt;s+(n&gt;=4?n*x:0),0)*V/M,
+    probMajority:V*p.slice(Math.floor(M/2)+1).reduce((s,x)=&gt;s+x,0),
+    probAtLeast90:V*p.slice(Math.ceil(.9*M)).reduce((s,x)=&gt;s+x,0)};
+}
+const configs=[[0,8],[.25,8],[1,8],[1,16],[1,Infinity]];
+function runAll(){
+  let rows=[];
+  for(let L of [4,6,8])for(let [b,k] of configs){
+    let reps=[1,2,3].map(i=&gt;experiment(L,b,k,20261216+i));
+    rows.push({N:2*L**3,b,K:Number.isFinite(k)?k:"uncapped",
+      max:reps.reduce((s,v)=&gt;s+v[0],0)/3,
+      frac:reps.reduce((s,v)=&gt;s+v[1],0)/3,
+      accepted:reps.reduce((s,v)=&gt;s+v[2],0)/3,reps});
+  }
+  return rows;
+}</pre></details><details><summary>Archived full run output, including all individual replicates</summary><pre>{
+  "grand": [
+    {
+      "mean": 1,
+      "fraction": 0.08030139707139432,
+      "tail": 0,
+      "z": 1.0000000000000007
+    },
+    {
+      "mean": 1.0000000000000002,
+      "fraction": 0.19967772488490032,
+      "tail": 0,
+      "z": 0.8452512828772006
+    },
+    {
+      "mean": 0.9999999999999996,
+      "fraction": 0.5924263993644574,
+      "tail": 1.0093368258894356e-297,
+      "z": 0.4147681573079222
+    },
+    {
+      "mean": 1.0000000000000044,
+      "fraction": 0.7668894669681036,
+      "tail": 9.880395288645137e-193,
+      "z": 0.2354948014877019
+    }
+  ],
+  "finite": [
+    {
+      "sum": 1.0000000000000266,
+      "fraction": 0.07814639709513294,
+      "probMajority": 1.994513419493502e-98,
+      "probAtLeast90": 1.0128723443818757e-226
+    },
+    {
+      "sum": 0.9999999999999772,
+      "fraction": 0.19380034828685913,
+      "probMajority": 1.1233853802280767e-46,
+      "probAtLeast90": 3.1800729188483665e-129
+    },
+    {
+      "sum": 1.0000000000000087,
+      "fraction": 0.5897511668654318,
+      "probMajority": 5.085487304147372e-27,
+      "probAtLeast90": 5.623804854158582e-83
+    },
+    {
+      "sum": 1.0000000000001539,
+      "fraction": 0.761813065712154,
+      "probMajority": 8.42206386811068e-9,
+      "probAtLeast90": 9.370073909508098e-38
+    },
+    {
+      "sum": 1.000000000000041,
+      "fraction": 0.9838579615183561,
+      "probMajority": 0.9999999999990976,
+      "probAtLeast90": 0.999999518669627
+    }
+  ],
+  "rows": [
+    {
+      "N": 128,
+      "b": 0,
+      "K": 8,
+      "max": 4.486666666666666,
+      "frac": 0.08057291666666667,
+      "accepted": 0.4999956597222222,
+      "reps": [
+        [
+          4.36,
+          0.075,
+          0.5000390625
+        ],
+        [
+          4.52,
+          0.0771875,
+          0.5001354166666667
+        ],
+        [
+          4.58,
+          0.08953125,
+          0.4998125
+        ]
+      ]
+    },
+    {
+      "N": 128,
+      "b": 0.25,
+      "K": 8,
+      "max": 7.553333333333334,
+      "frac": 0.19838541666666668,
+      "accepted": 0.4724800347222222,
+      "reps": [
+        [
+          7.42,
+          0.1990625,
+          0.47236979166666665
+        ],
+        [
+          7.38,
+          0.20203125,
+          0.47283854166666667
+        ],
+        [
+          7.86,
+          0.1940625,
+          0.47223177083333334
+        ]
+      ]
+    },
+    {
+      "N": 128,
+      "b": 1,
+      "K": 8,
+      "max": 16.939999999999998,
+      "frac": 0.5901041666666667,
+      "accepted": 0.2563654513888889,
+      "reps": [
+        [
+          17.2,
+          0.5815625,
+          0.2594453125
+        ],
+        [
+          16.74,
+          0.58984375,
+          0.25380989583333335
+        ],
+        [
+          16.88,
+          0.59890625,
+          0.25584114583333334
+        ]
+      ]
+    },
+    {
+      "N": 128,
+      "b": 1,
+      "K": 16,
+      "max": 31.266666666666666,
+      "frac": 0.7791666666666667,
+      "accepted": 0.12633072916666666,
+      "reps": [
+        [
+          35.48,
+          0.73921875,
+          0.14021875
+        ],
+        [
+          29.04,
+          0.80078125,
+          0.11981770833333333
+        ],
+        [
+          29.28,
+          0.7975,
+          0.11895572916666666
+        ]
+      ]
+    },
+    {
+      "N": 128,
+      "b": 1,
+      "K": "uncapped",
+      "max": 87.12,
+      "frac": 0.9709375000000001,
+      "accepted": 0.042066840277777774,
+      "reps": [
+        [
+          73.06,
+          0.97546875,
+          0.039513020833333336
+        ],
+        [
+          63.52,
+          0.9625,
+          0.04118489583333333
+        ],
+        [
+          124.78,
+          0.97484375,
+          0.04550260416666667
+        ]
+      ]
+    },
+    {
+      "N": 432,
+      "b": 0,
+      "K": 8,
+      "max": 5.08,
+      "frac": 0.07935185185185185,
+      "accepted": 0.4999588477366255,
+      "reps": [
+        [
+          5.02,
+          0.08134259259259262,
+          0.49961805555555555
+        ],
+        [
+          5.12,
+          0.0799074074074074,
+          0.5001242283950618
+        ],
+        [
+          5.1,
+          0.07680555555555556,
+          0.5001342592592593
+        ]
+      ]
+    },
+    {
+      "N": 432,
+      "b": 0.25,
+      "K": 8,
+      "max": 9.62,
+      "frac": 0.19566358024691358,
+      "accepted": 0.47027160493827164,
+      "reps": [
+        [
+          9.84,
+          0.1974074074074074,
+          0.4690339506172839
+        ],
+        [
+          9.58,
+          0.1935185185185185,
+          0.47096064814814814
+        ],
+        [
+          9.44,
+          0.19606481481481486,
+          0.47082021604938273
+        ]
+      ]
+    },
+    {
+      "N": 432,
+      "b": 1,
+      "K": 8,
+      "max": 18.62,
+      "frac": 0.5898919753086419,
+      "accepted": 0.2558634259259259,
+      "reps": [
+        [
+          18.82,
+          0.5855555555555555,
+          0.25227314814814816
+        ],
+        [
+          18.42,
+          0.5911111111111109,
+          0.257741512345679
+        ],
+        [
+          18.62,
+          0.5930092592592594,
+          0.2575756172839506
+        ]
+      ]
+    },
+    {
+      "N": 432,
+      "b": 1,
+      "K": 16,
+      "max": 34.85333333333333,
+      "frac": 0.7824074074074074,
+      "accepted": 0.12163091563786006,
+      "reps": [
+        [
+          33.18,
+          0.7898148148148149,
+          0.11939197530864197
+        ],
+        [
+          35,
+          0.7845370370370371,
+          0.12344444444444444
+        ],
+        [
+          36.38,
+          0.7728703703703705,
+          0.12205632716049383
+        ]
+      ]
+    },
+    {
+      "N": 432,
+      "b": 1,
+      "K": "uncapped",
+      "max": 84.33333333333333,
+      "frac": 0.9487037037037037,
+      "accepted": 0.043714248971193415,
+      "reps": [
+        [
+          81.42,
+          0.9544907407407408,
+          0.04271064814814815
+        ],
+        [
+          93.96,
+          0.9362500000000001,
+          0.0471520061728395
+        ],
+        [
+          77.62,
+          0.9553703703703702,
+          0.04128009259259259
+        ]
+      ]
+    },
+    {
+      "N": 1024,
+      "b": 0,
+      "K": 8,
+      "max": 5.553333333333334,
+      "frac": 0.07916666666666666,
+      "accepted": 0.5000485026041667,
+      "reps": [
+        [
+          5.64,
+          0.0811328125,
+          0.49985904947916665
+        ],
+        [
+          5.5,
+          0.07810546875,
+          0.500423828125
+        ],
+        [
+          5.52,
+          0.07826171875,
+          0.4998626302083333
+        ]
+      ]
+    },
+    {
+      "N": 1024,
+      "b": 0.25,
+      "K": 8,
+      "max": 11.133333333333333,
+      "frac": 0.19854166666666664,
+      "accepted": 0.4695780164930556,
+      "reps": [
+        [
+          10.68,
+          0.1964453125,
+          0.4696354166666667
+        ],
+        [
+          11.46,
+          0.20150390625,
+          0.4691809895833333
+        ],
+        [
+          11.26,
+          0.19767578125,
+          0.4699176432291667
+        ]
+      ]
+    },
+    {
+      "N": 1024,
+      "b": 1,
+      "K": 8,
+      "max": 20.54,
+      "frac": 0.5929947916666666,
+      "accepted": 0.25706749131944445,
+      "reps": [
+        [
+          20.58,
+          0.5923046875,
+          0.2558603515625
+        ],
+        [
+          20.44,
+          0.58849609375,
+          0.2572242838541667
+        ],
+        [
+          20.6,
+          0.59818359375,
+          0.25811783854166664
+        ]
+      ]
+    },
+    {
+      "N": 1024,
+      "b": 1,
+      "K": 16,
+      "max": 37.88666666666666,
+      "frac": 0.7778255208333332,
+      "accepted": 0.12463639322916666,
+      "reps": [
+        [
+          38.24,
+          0.7858203125,
+          0.11992545572916667
+        ],
+        [
+          37.68,
+          0.7710546875,
+          0.13029361979166668
+        ],
+        [
+          37.74,
+          0.7766015625,
+          0.12369010416666666
+        ]
+      ]
+    },
+    {
+      "N": 1024,
+      "b": 1,
+      "K": "uncapped",
+      "max": 89.28666666666668,
+      "frac": 0.9550455729166666,
+      "accepted": 0.04225759548611111,
+      "reps": [
+        [
+          91.48,
+          0.95595703125,
+          0.0416396484375
+        ],
+        [
+          82.4,
+          0.948984375,
+          0.043247721354166664
+        ],
+        [
+          93.98,
+          0.9601953125,
+          0.04188541666666667
+        ]
+      ]
+    }
+  ]
+}</pre></details><script>function weight(n,beta,K){
+  let k=Math.min(n,K);return 1+beta*k*(k-1)/2;
+}
+function experiment(L,beta,K,seed){
+  const V=2*L**3,M=V;
+  const idx=(a,b,c,s)=>2*((((a+L)%L)*L+(b+L)%L)*L+(c+L)%L)+s;
+  const adj=Array.from({length:V},()=>[]);
+  for(let a=0;a<L;a++)for(let b=0;b<L;b++)for(let c=0;c<L;c++)
+  for(const [i,j,k] of [[0,0,0],[1,0,0],[0,1,0],[0,0,1]]){
+    let u=idx(a,b,c,0),v=idx(a+i,b+j,c+k,1);
+    adj[u].push(v);adj[v].push(u);
+  }
+  let x=seed>>>0;
+  function rand(){x^=x<<13;x^=x>>>17;x^=x<<5;return(x>>>0)/4294967296}
+  const n=new Int32Array(V).fill(1),pos=Int32Array.from({length:M},(_,i)=>i);
+  const W=Array.from({length:M+1},(_,j)=>weight(j,beta,K));
+  let max=0,frac=0,accept=0,samples=0;
+  for(let t=0;t<3000;t++){
+    for(let j=0;j<M;j++){
+      let p=Math.floor(rand()*M),u=pos[p],v=adj[u][Math.floor(rand()*4)];
+      let a=W[n[v]],b=W[n[u]-1];
+      if(rand()<a/(a+b)){n[u]--;n[v]++;pos[p]=v;accept++}
+    }
+    if(t>=2000&&t%20===0){
+      let m=0,f=0;
+      for(let y of n){m=Math.max(m,y);if(y>=4)f+=y}
+      max+=m;frac+=f/M;samples++;
+    }
+  }
+  if(n.reduce((s,v)=>s+v,0)!==M)throw Error("Conservation failed");
+  return [max/samples,frac/samples,accept/(3000*M)];
+}
+function grand(beta,K,rho=1){
+  if(!Number.isFinite(K)&&beta>0)throw Error("No positive fugacity");
+  const logs=[0];
+  for(let n=1;n<=300;n++)logs.push(logs[n-1]+Math.log(weight(n-1,beta,K))-Math.log(n));
+  function at(logz){
+    let a=logs.map((x,n)=>x+n*logz),m=Math.max(...a),p=a.map(x=>Math.exp(x-m));
+    let z=p.reduce((x,y)=>x+y);p=p.map(x=>x/z);
+    return {mean:p.reduce((s,x,n)=>s+n*x,0),fraction:p.reduce((s,x,n)=>s+(n>=4?n*x:0),0)/rho,tail:p[300]};
+  }
+  let lo=-20,hi=5;
+  for(let i=0;i<80;i++){let m=(lo+hi)/2;if(at(m).mean>rho)hi=m;else lo=m}
+  return {...at((lo+hi)/2),z:Math.exp((lo+hi)/2)};
+}
+function canonical(V,M,beta,K){
+  const f=[0];
+  for(let n=1;n<=M;n++)f.push(f[n-1]+Math.log(weight(n-1,beta,K))-Math.log(n));
+  const add=(a,b)=>a===-Infinity?b:b===-Infinity?a:Math.max(a,b)+Math.log1p(Math.exp(-Math.abs(a-b)));
+  let d=Array(M+1).fill(-Infinity);d[0]=0;
+  for(let v=1;v<V;v++){
+    let e=Array(M+1).fill(-Infinity);
+    for(let n=0;n<=M;n++)for(let k=0;k<=n;k++)e[n]=add(e[n],f[k]+d[n-k]);
+    d=e;
+  }
+  let z=-Infinity;for(let n=0;n<=M;n++)z=add(z,f[n]+d[M-n]);
+  let p=f.map((x,n)=>Math.exp(x+d[M-n]-z));
+  return {sum:p.reduce((s,x)=>s+x,0),fraction:p.reduce((s,x,n)=>s+(n>=4?n*x:0),0)*V/M,
+    probMajority:V*p.slice(Math.floor(M/2)+1).reduce((s,x)=>s+x,0),
+    probAtLeast90:V*p.slice(Math.ceil(.9*M)).reduce((s,x)=>s+x,0)};
+}
+const configs=[[0,8],[.25,8],[1,8],[1,16],[1,Infinity]];
+function runAll(){
+  let rows=[];
+  for(let L of [4,6,8])for(let [b,k] of configs){
+    let reps=[1,2,3].map(i=>experiment(L,b,k,20261216+i));
+    rows.push({N:2*L**3,b,K:Number.isFinite(k)?k:"uncapped",
+      max:reps.reduce((s,v)=>s+v[0],0)/3,
+      frac:reps.reduce((s,v)=>s+v[1],0)/3,
+      accepted:reps.reduce((s,v)=>s+v[2],0)/3,reps});
+  }
+  return rows;
+}
+document.getElementById("eq").onclick=()=>{document.getElementById("out").textContent=JSON.stringify({grand:configs.slice(0,4).map(([b,k])=>grand(b,k)),finite:configs.map(([b,k])=>canonical(128,128,b,k))},null,2)};
+document.getElementById("sim").onclick=()=>{document.getElementById("out").textContent="Computing…";setTimeout(()=>{try{document.getElementById("out").textContent=JSON.stringify(runAll(),null,2)}catch(e){document.getElementById("out").textContent=String(e)}},20)};</script>
+<h2>11. Bibliography and mathematical context</h2><ol><li>Francom, <a href="Spatial_Mechanics_Pointer_Swapping_Research_Paper.html">Spatial Mechanics</a>, December 2026, including the pointer algebra, tetrahedral averaging, and overhead Green-function model.</li><li>Francom, <a href="Z0_Machine_Relational_Information_Research_Paper.html">The Z₀ Machine</a>, December 2026.</li><li>Evans and Waclaw, <a href="https://arxiv.org/abs/1312.5642">Condensation in stochastic mass transport models: beyond the zero-range process</a>, Journal of Physics A (2014). Misanthrope and target processes, factorized steady states, condensation and kinetics.</li><li>Grosskinsky, Redig and Vafayi, <a href="https://doi.org/10.1007/s10955-011-0151-9">Condensation in the Inclusion Process and Related Models</a>, Journal of Statistical Physics 142, 952–974 (2011).</li><li>Chleboun and Grosskinsky, <a href="https://ora.ox.ac.uk/objects/uuid%3A5aced138-57d6-4b6c-a212-45a9976f59bc">Condensation in stochastic particle systems with stationary product measures</a>, for ensemble equivalence and concentration.</li><li><a href="https://github.com/lightrock/numerion">Numerion</a>, companion mathematical discovery infrastructure.</li></ol><footer>Research report IV · December 16, 2026 · <a href="https://github.com/lightrock/physics_asbinary">Physics as Binary</a>. Exact results concern the specified stochastic model. Physical interpretations are exploratory.</footer></main></body></html>
