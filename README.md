@@ -42,6 +42,14 @@ The third paper investigates Francom's hypothesis that processing delay produces
 
 The fourth paper develops Francom's hypothesis that clumped information processes require more internal communication, reducing capacity for far-pointer activity. It separates observer-relative clocks, symmetric interaction workloads and pointer priorities, proves the stationary distribution of a conservative communication-feedback model, and compares capped finite-size clustering with uncapped computational concentration. Includes 45 independently reproduced simulations, finite-population equilibrium calculations, mathematical derivations and executable verification. Statistical clumping is distinguished from permanent binding, and computational concentration from physical gravity or black holes.
 
+## Research paper V: Spatial Mechanics III
+
+**[Spatial Mechanics III — The Seeds of Planet Formation](https://lightrock.github.io/physics_asbinary/Spatial_Mechanics_III_Seeds_of_Planet_Formation_Research_Paper.html)**
+
+[HTML source](docs/Spatial_Mechanics_III_Seeds_of_Planet_Formation_Research_Paper.html) · [Download standalone HTML](https://raw.githubusercontent.com/lightrock/physics_asbinary/main/docs/Spatial_Mechanics_III_Seeds_of_Planet_Formation_Research_Paper.html) · [Experimental record](docs/Spatial_Mechanics_Work_Budget_Experiment.md)
+
+The fifth paper tests whether finite processing budgets produce statistical clumping without an explicit attractive force or an imposed maximum occupancy. It proves the exact stationary distribution for independently provisioned machines, compares a shared computational bottleneck, measures membership turnover in tagged pairs, and establishes that scalar slowdown alone has zero conditional directional drift. Includes 51 reproduced simulation runs, mathematical proofs, three data figures, raw results, C and Python sources, and an offline equilibrium verifier. Planet formation is the motivating research direction, not a demonstrated physical process.
+
 ## Initial experimental results
 
 | Measure | Reported result |
