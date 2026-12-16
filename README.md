@@ -34,6 +34,14 @@ This second paper investigates the historical 39-bit Z₀ as an evolving informa
 
 The third paper investigates Francom's hypothesis that processing delay produces apparent space and pointer relationships swap continuously. An explicitly defined alternating four-pointer algebra yields a diamond network, an exact cubic delay-ball growth theorem, and isotropic diffusion. Includes mathematical proofs, reproduced numerical experiments, and an executable verification appendix. The extended paper also proves tetrahedral averaging of unequal coupling strengths, quantifies collective synchronization, and tests the hypothesis that clumped matter consumes more processing capacity in internal communication. It reproduces an inverse-distance overhead response on a diamond network and distinguishes slow-state accumulation from genuine gravitational acceleration. The necessary algebraic and physical assumptions remain explicit.
 
+## Research paper IV: Spatial Mechanics II
+
+**[Spatial Mechanics II — Computational Overhead, Emergent Attraction, Binding and Collapse](https://lightrock.github.io/physics_asbinary/Spatial_Mechanics_II_Computational_Overhead_Research_Paper.html)**
+
+[HTML source](docs/Spatial_Mechanics_II_Computational_Overhead_Research_Paper.html) · [Download standalone HTML](https://raw.githubusercontent.com/lightrock/physics_asbinary/main/docs/Spatial_Mechanics_II_Computational_Overhead_Research_Paper.html)
+
+The fourth paper develops Francom's hypothesis that clumped information processes require more internal communication, reducing capacity for far-pointer activity. It separates observer-relative clocks, symmetric interaction workloads and pointer priorities, proves the stationary distribution of a conservative communication-feedback model, and compares capped finite-size clustering with uncapped computational concentration. Includes 45 independently reproduced simulations, finite-population equilibrium calculations, mathematical derivations and executable verification. Statistical clumping is distinguished from permanent binding, and computational concentration from physical gravity or black holes.
+
 ## Initial experimental results
 
 | Measure | Reported result |
