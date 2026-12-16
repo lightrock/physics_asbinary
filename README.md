@@ -18,6 +18,14 @@ The historical pre-2019 characteristic impedance of vacuum (Z₀) inspired the r
 
 The paper presents the methodology, constant-by-constant findings available in the experimental record, exact mathematical identities, candidate reconstruction recipes, negative results, randomized controls and a research agenda for Numerion.
 
+## Companion research paper: The Z₀ Machine
+
+**[The Z₀ Machine — Relational Information and Discrete Gauge Geometry](https://lightrock.github.io/physics_asbinary/Z0_Machine_Relational_Information_Research_Paper.html)**
+
+[HTML source](docs/Z0_Machine_Relational_Information_Research_Paper.html) · [Download standalone HTML](https://raw.githubusercontent.com/lightrock/physics_asbinary/main/docs/Z0_Machine_Relational_Information_Research_Paper.html)
+
+This second paper investigates the historical 39-bit Z₀ as an evolving information machine: three-bit operation addresses, packet framing, observers and boundary noncommutativity, the 3 × 13 rail decomposition, a native tetrahedral subgroup of SU(3), and the invisible common mode. Includes all four historical BigCalc2 layouts and an executable, offline exact-verification appendix. The physical interpretations are exploratory.
+
 ## Initial experimental results
 
 | Measure | Reported result |
