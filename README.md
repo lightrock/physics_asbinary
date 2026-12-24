@@ -58,6 +58,14 @@ The fifth paper tests whether finite processing budgets produce statistical clum
 
 The sixth paper returns to coupled 39-bit Z₀ machines and investigates identifiable localized structures. It derives the shared-port confined-subspace dimension, constructs a 15-tick triangular phase rotor with opposite labeled orientations, and establishes the exact synchronization-protection criterion: repeated observer contacts spaced by multiples of 39 or 105 ticks leave the original core trajectory unchanged in the supplied model. Includes six exact support tests, six repeated-contact experiments for both orientations, three embedded scientific figures, full reproducible JavaScript and an offline mathematical verifier. The rotor is a classical information pattern, not an identified electron or a demonstration of quantum measurement.
 
+## Research paper VII: Spatial Mechanics V
+
+**[Spatial Mechanics V — Geometry Without Coordinates](https://lightrock.github.io/physics_asbinary/Spatial_Mechanics_V_Blind_Relational_Geometry_Research_Paper.html)**
+
+[HTML source](docs/Spatial_Mechanics_V_Blind_Relational_Geometry_Research_Paper.html) · [Download standalone HTML](https://raw.githubusercontent.com/lightrock/physics_asbinary/main/docs/Spatial_Mechanics_V_Blind_Relational_Geometry_Research_Paper.html) · [Reproducible Numerion experiment](docs/experiments/blind-relational-geometry.mjs) · [Exact evidence](docs/experiments/blind-relational-geometry-evidence.json)
+
+The seventh paper withholds the original bit labels, rail layout, tetrahedral graph and alternating-pointer quotient. From anonymous temporal traces it recovers a unique sparse 39-channel cyclic dependency, two independent routes to 13 triple classes, nontrivial three-sheeted transport holonomy and an exact local tetrahedral state metric. The recovered inter-channel shortest-delay metrics instead fail Euclidean embeddability and grow linearly. Native Numerion verifies the recursive grammar count and witness, GF(2) factors, all 741 pair-impulse periods, all 39 relative ports' protected timing, rational Gram certificates and a hereditary-time state jump. All 32 matched seed controls recover the same grouping, so this is structural mathematics of the supplied dynamics, not unique evidence about Z₀ or a derivation of physical space.
+
 ## Initial experimental results
 
 | Measure | Reported result |
